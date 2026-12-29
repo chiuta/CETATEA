@@ -1,0 +1,67 @@
+{
+ "tagline": "要塞、城堡和考古遗址",
+ "singular": "遗址",
+ "fields": {
+  "historic": "历史类型",
+  "castle_type": "城堡类型",
+  "site_type": "遗址类型",
+  "start_date": "年代",
+  "ref:RO:lmi": "LMI 文物编号",
+  "opening_hours": "开放时间",
+  "fee": "收费",
+  "phone": "电话",
+  "website": "网站"
+ },
+ "reports": {
+  "ok": "✅ 可参观",
+  "closed": "🚧 关闭或施工中",
+  "danger": "⚠️ 通行危险"
+ },
+ "landing": {
+  "headline": "附近有要塞吗？",
+  "lead": "来自 OpenStreetMap 的罗马尼亚要塞、城堡、废墟和考古遗址。有些只剩地面痕迹。",
+  "cards": [
+   [
+    "🗺️",
+    "出游灵感",
+    "看看沿途有什么，并打开导航。"
+   ],
+   [
+    "⚠️",
+    "当心废墟",
+    "记录危险通道或已关闭的遗址。"
+   ]
+  ],
+  "faq": [
+   [
+    "每个点都能参观吗？",
+    "不能。请向管理方确认通行和开放时间，并遵守现场标识。"
+   ],
+   [
+    "可以在遗址寻找物品吗？",
+    "请勿挖掘或带走任何东西。如有发现，请告知有关部门。"
+   ]
+  ]
+ },
+ "values": {
+  "castle": "城堡",
+  "fort": "堡垒",
+  "ruins": "废墟",
+  "archaeological_site": "考古遗址",
+  "defensive": "防御型",
+  "stately": "府邸",
+  "fortress": "要塞",
+  "manor": "庄园",
+  "palace": "宫殿",
+  "fortification": "防御工事",
+  "tumulus": "古墓冢",
+  "settlement": "聚落",
+  "yes": "是",
+  "no": "否"
+ },
+ "filters": {
+  "castle": "🏰 城堡",
+  "arch": "🏺 考古",
+  "lmi": "🏷️ 有 LMI 编号"
+ }
+}

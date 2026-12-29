@@ -1,0 +1,67 @@
+{
+ "tagline": "fortalezas, castelos e sítios arqueológicos",
+ "singular": "Sítio",
+ "fields": {
+  "historic": "Tipo histórico",
+  "castle_type": "Tipo de castelo",
+  "site_type": "Tipo de sítio",
+  "start_date": "Data",
+  "ref:RO:lmi": "Código de património LMI",
+  "opening_hours": "Horário",
+  "fee": "Entrada paga",
+  "phone": "Telefone",
+  "website": "Site"
+ },
+ "reports": {
+  "ok": "✅ Visitável",
+  "closed": "🚧 Fechado ou em obras",
+  "danger": "⚠️ Acesso perigoso"
+ },
+ "landing": {
+  "headline": "Há alguma fortaleza por perto?",
+  "lead": "Fortalezas, castelos, ruínas e sítios arqueológicos na Roménia, do OpenStreetMap. Alguns são apenas vestígios no terreno.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideias de passeio",
+    "Vê o que há no teu caminho e abre a navegação."
+   ],
+   [
+    "⚠️",
+    "Cuidado com as ruínas",
+    "Assinala um acesso perigoso ou um sítio fechado."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso visitar todos os pontos?",
+    "Não. Confirma o acesso e o horário com quem gere o sítio e respeita a sinalização no local."
+   ],
+   [
+    "Posso procurar objetos num sítio?",
+    "Não escaves nem leves nada. Se encontrares algo, avisa as autoridades."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castelo",
+  "fort": "forte",
+  "ruins": "ruínas",
+  "archaeological_site": "sítio arqueológico",
+  "defensive": "defensivo",
+  "stately": "casa senhorial",
+  "fortress": "fortaleza",
+  "manor": "solar",
+  "palace": "palácio",
+  "fortification": "fortificação",
+  "tumulus": "mamoa",
+  "settlement": "povoado",
+  "yes": "sim",
+  "no": "não"
+ },
+ "filters": {
+  "castle": "🏰 Castelos",
+  "arch": "🏺 Arqueologia",
+  "lmi": "🏷️ Com código LMI"
+ }
+}

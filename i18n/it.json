@@ -1,0 +1,67 @@
+{
+ "tagline": "fortezze, castelli e siti archeologici",
+ "singular": "Sito",
+ "fields": {
+  "historic": "Tipo storico",
+  "castle_type": "Tipo di castello",
+  "site_type": "Tipo di sito",
+  "start_date": "Risale a",
+  "ref:RO:lmi": "Codice LMI (beni culturali)",
+  "opening_hours": "Orari",
+  "fee": "A pagamento",
+  "phone": "Telefono",
+  "website": "Sito web"
+ },
+ "reports": {
+  "ok": "✅ Visitabile",
+  "closed": "🚧 Chiuso o in lavori",
+  "danger": "⚠️ Accesso pericoloso"
+ },
+ "landing": {
+  "headline": "C’è una fortezza qui vicino?",
+  "lead": "Fortezze, castelli, rovine e siti archeologici in Romania da OpenStreetMap. Di alcuni restano solo tracce nel terreno.",
+  "cards": [
+   [
+    "🗺️",
+    "Idee per una gita",
+    "Guarda cosa c’è sul tuo percorso e apri la navigazione."
+   ],
+   [
+    "⚠️",
+    "Attenzione alle rovine",
+    "Annota un accesso pericoloso o un sito chiuso."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso visitare ogni punto?",
+    "No. Verifica accesso e orari con il gestore del sito e rispetta i cartelli sul posto."
+   ],
+   [
+    "Posso cercare oggetti in un sito?",
+    "Non scavare e non portare via nulla. Se trovi qualcosa, avvisa le autorità."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castello",
+  "fort": "forte",
+  "ruins": "rovine",
+  "archaeological_site": "sito archeologico",
+  "defensive": "difensivo",
+  "stately": "dimora signorile",
+  "fortress": "fortezza",
+  "manor": "maniero",
+  "palace": "palazzo",
+  "fortification": "fortificazione",
+  "tumulus": "tumulo",
+  "settlement": "insediamento",
+  "yes": "sì",
+  "no": "no"
+ },
+ "filters": {
+  "castle": "🏰 Castelli",
+  "arch": "🏺 Archeologia",
+  "lmi": "🏷️ Con codice LMI"
+ }
+}

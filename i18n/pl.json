@@ -1,0 +1,67 @@
+{
+ "tagline": "twierdze, zamki i stanowiska archeologiczne",
+ "singular": "Obiekt",
+ "fields": {
+  "historic": "Typ historyczny",
+  "castle_type": "Rodzaj zamku",
+  "site_type": "Rodzaj stanowiska",
+  "start_date": "Datowanie",
+  "ref:RO:lmi": "Kod zabytku LMI",
+  "opening_hours": "Godziny",
+  "fee": "Opłata",
+  "phone": "Telefon",
+  "website": "Strona WWW"
+ },
+ "reports": {
+  "ok": "✅ Można zwiedzać",
+  "closed": "🚧 Zamknięte lub w remoncie",
+  "danger": "⚠️ Niebezpieczne dojście"
+ },
+ "landing": {
+  "headline": "Jest w pobliżu jakaś twierdza?",
+  "lead": "Twierdze, zamki, ruiny i stanowiska archeologiczne w Rumunii z OpenStreetMap. Niektóre to tylko ślady w ziemi.",
+  "cards": [
+   [
+    "🗺️",
+    "Pomysły na wycieczkę",
+    "Zobacz, co jest po drodze, i włącz nawigację."
+   ],
+   [
+    "⚠️",
+    "Uwaga na ruiny",
+    "Zaznacz niebezpieczne dojście lub zamknięty obiekt."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy można zwiedzić każdy punkt?",
+    "Nie. Sprawdź dostęp i godziny u zarządcy i przestrzegaj zakazów na miejscu."
+   ],
+   [
+    "Czy wolno szukać przedmiotów na stanowisku?",
+    "Nie kop i niczego nie zabieraj. Jeśli coś znajdziesz, powiadom władze."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "zamek",
+  "fort": "fort",
+  "ruins": "ruiny",
+  "archaeological_site": "stanowisko archeologiczne",
+  "defensive": "obronny",
+  "stately": "rezydencja",
+  "fortress": "twierdza",
+  "manor": "dwór",
+  "palace": "pałac",
+  "fortification": "fortyfikacja",
+  "tumulus": "kurhan",
+  "settlement": "osada",
+  "yes": "tak",
+  "no": "nie"
+ },
+ "filters": {
+  "castle": "🏰 Zamki",
+  "arch": "🏺 Archeologia",
+  "lmi": "🏷️ Z kodem LMI"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "tagline": "fortikaĵoj, kasteloj kaj arkeologiaj lokoj",
+ "singular": "Vidindaĵo",
+ "fields": {
+  "historic": "Historia speco",
+  "castle_type": "Speco de kastelo",
+  "site_type": "Speco de loko",
+  "start_date": "Datiĝas de",
+  "ref:RO:lmi": "Heredaĵa kodo LMI",
+  "opening_hours": "Horaro",
+  "fee": "Pago",
+  "phone": "Telefono",
+  "website": "Retejo"
+ },
+ "reports": {
+  "ok": "✅ Vizitebla",
+  "closed": "🚧 Fermita aŭ en laboroj",
+  "danger": "⚠️ Danĝera aliro"
+ },
+ "landing": {
+  "headline": "Ĉu estas fortikaĵo proksime?",
+  "lead": "Fortikaĵoj, kasteloj, ruinoj kaj arkeologiaj lokoj en Rumanio el OpenStreetMap. Iuj estas nur spuroj en la grundo.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideoj por ekskursoj",
+    "Vidu, kio estas sur via vojo, kaj malfermu navigadon."
+   ],
+   [
+    "⚠️",
+    "Atentu la ruinojn",
+    "Notu danĝeran aliron aŭ fermitan lokon."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu mi povas viziti ĉiun punkton?",
+    "Ne. Kontrolu la aliron kaj horaron ĉe la administranto kaj obeu la surlokajn signojn."
+   ],
+   [
+    "Ĉu mi rajtas serĉi objektojn en tia loko?",
+    "Nenion fosu nek prenu. Se vi trovas ion, informu la aŭtoritatojn."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kastelo",
+  "fort": "fortikaĵo",
+  "ruins": "ruinoj",
+  "archaeological_site": "arkeologia loko",
+  "defensive": "defenda",
+  "stately": "nobela rezidejo",
+  "fortress": "citadelo",
+  "manor": "bieno",
+  "palace": "palaco",
+  "fortification": "fortikigo",
+  "tumulus": "tumulo",
+  "settlement": "setlejo",
+  "yes": "jes",
+  "no": "ne"
+ },
+ "filters": {
+  "castle": "🏰 Kasteloj",
+  "arch": "🏺 Arkeologio",
+  "lmi": "🏷️ Kun kodo LMI"
+ }
+}

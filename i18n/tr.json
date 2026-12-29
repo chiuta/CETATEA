@@ -1,0 +1,67 @@
+{
+ "tagline": "hisarlar, kaleler ve arkeolojik alanlar",
+ "singular": "Alan",
+ "fields": {
+  "historic": "Tarihî tür",
+  "castle_type": "Kale türü",
+  "site_type": "Alan türü",
+  "start_date": "Tarihi",
+  "ref:RO:lmi": "LMI miras kodu",
+  "opening_hours": "Saatler",
+  "fee": "Ücret",
+  "phone": "Telefon",
+  "website": "Web sitesi"
+ },
+ "reports": {
+  "ok": "✅ Ziyaret edilebilir",
+  "closed": "🚧 Kapalı ya da çalışma var",
+  "danger": "⚠️ Güvensiz erişim"
+ },
+ "landing": {
+  "headline": "Yakında kale var mı?",
+  "lead": "OpenStreetMap'ten Romanya'daki hisarlar, kaleler, kalıntılar ve arkeolojik alanlar. Bazıları yalnızca arazideki izlerdir.",
+  "cards": [
+   [
+    "🗺️",
+    "Gezi fikirleri",
+    "Yolunun üstünde ne var bak ve navigasyonu aç."
+   ],
+   [
+    "⚠️",
+    "Kalıntılara dikkat",
+    "Güvensiz erişimi ya da kapalı bir alanı not et."
+   ]
+  ],
+  "faq": [
+   [
+    "Her noktayı ziyaret edebilir miyim?",
+    "Hayır. Erişimi ve saatleri alan yönetiminden kontrol et, yerindeki uyarılara uy."
+   ],
+   [
+    "Bir alanda eşya arayabilir miyim?",
+    "Kazma ve hiçbir şey alma. Bir şey bulursan yetkililere haber ver."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kale / şato",
+  "fort": "tabya",
+  "ruins": "kalıntı",
+  "archaeological_site": "arkeolojik alan",
+  "defensive": "savunma amaçlı",
+  "stately": "konak",
+  "fortress": "hisar",
+  "manor": "malikâne",
+  "palace": "saray",
+  "fortification": "tahkimat",
+  "tumulus": "tümülüs",
+  "settlement": "yerleşim",
+  "yes": "evet",
+  "no": "hayır"
+ },
+ "filters": {
+  "castle": "🏰 Kaleler",
+  "arch": "🏺 Arkeoloji",
+  "lmi": "🏷️ LMI kodlu"
+ }
+}

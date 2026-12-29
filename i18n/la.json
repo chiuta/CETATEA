@@ -1,0 +1,67 @@
+{
+ "tagline": "arces, castella et loci archaeologici",
+ "singular": "Locus",
+ "fields": {
+  "historic": "Genus historicum",
+  "castle_type": "Genus castelli",
+  "site_type": "Genus loci",
+  "start_date": "Aetas",
+  "ref:RO:lmi": "Codex patrimonii LMI",
+  "opening_hours": "Horae",
+  "fee": "Pretium",
+  "phone": "Telephonum",
+  "website": "Situs interretialis"
+ },
+ "reports": {
+  "ok": "✅ Visitari potest",
+  "closed": "🚧 Clausum aut in opere",
+  "danger": "⚠️ Aditus periculosus"
+ },
+ "landing": {
+  "headline": "Estne arx in propinquo?",
+  "lead": "Arces, castella, ruinae et loci archaeologici Romaniae ex OpenStreetMap. Quidam tantum vestigia in solo sunt.",
+  "cards": [
+   [
+    "🗺️",
+    "Consilia itineris",
+    "Vide quid in via tua sit et navigationem aperi."
+   ],
+   [
+    "⚠️",
+    "Cave ruinas",
+    "Aditum periculosum aut locum clausum nota."
+   ]
+  ],
+  "faq": [
+   [
+    "Possumne quemlibet locum visitare?",
+    "Minime. Aditum et horas apud curatorem inspice et signis in loco pare."
+   ],
+   [
+    "Licetne res in loco quaerere?",
+    "Noli fodere neque quicquam auferre. Si quid invenis, magistratus certiores fac."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castellum",
+  "fort": "propugnaculum",
+  "ruins": "ruinae",
+  "archaeological_site": "locus archaeologicus",
+  "defensive": "munitum",
+  "stately": "villa nobilis",
+  "fortress": "arx",
+  "manor": "praedium",
+  "palace": "palatium",
+  "fortification": "munitio",
+  "tumulus": "tumulus",
+  "settlement": "vicus",
+  "yes": "ita",
+  "no": "non"
+ },
+ "filters": {
+  "castle": "🏰 Castella",
+  "arch": "🏺 Archaeologia",
+  "lmi": "🏷️ Cum codice LMI"
+ }
+}

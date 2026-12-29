@@ -1,0 +1,67 @@
+{
+ "tagline": "qaleler, saraylar ve arheologik yerler",
+ "singular": "Yer",
+ "fields": {
+  "historic": "Tarihiy çeşit",
+  "castle_type": "Qale çeşiti",
+  "site_type": "Yer çeşiti",
+  "start_date": "Tarihı",
+  "ref:RO:lmi": "LMI miras kodu",
+  "opening_hours": "İş saatları",
+  "fee": "Tölevli",
+  "phone": "Telefon",
+  "website": "Sayt"
+ },
+ "reports": {
+  "ok": "✅ Ziyaret etmek mümkün",
+  "closed": "🚧 Qapalı yaki tamirde",
+  "danger": "⚠️ Havflı yol"
+ },
+ "landing": {
+  "headline": "Yaqında qale barmı?",
+  "lead": "Romaniyada qaleler, saraylar, harabeler ve arheologik yerler, OpenStreetMap'ten. Bazıları tek topraqtaki izlerdir.",
+  "cards": [
+   [
+    "🗺️",
+    "Seyaat fikirleri",
+    "Yoluñda ne olğanını kör ve yol kösterüvni aç."
+   ],
+   [
+    "⚠️",
+    "Harabelerde diqqat",
+    "Havflı yolnı yaki qapalı yerni qayd et."
+   ]
+  ],
+  "faq": [
+   [
+    "Er noqtanı ziyaret etip olamı?",
+    "Yoq. İrişim ve saatlarnı yer müdiriyetinden teşker ve yerindeki yasaqlarğa riayet et."
+   ],
+   [
+    "Bu yerlerde eşya qıdırıp olamı?",
+    "Qazma ve bir şey alma. Bir şey tapsañ, akimiyetke bildir."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "qale / saray",
+  "fort": "fort",
+  "ruins": "harabeler",
+  "archaeological_site": "arheologik yer",
+  "defensive": "qorçalav",
+  "stately": "asılzade evi",
+  "fortress": "qale",
+  "manor": "çiftlik sarayı",
+  "palace": "saray",
+  "fortification": "istihkâm",
+  "tumulus": "qurğan",
+  "settlement": "yaşayış yeri",
+  "yes": "ebet",
+  "no": "yoq"
+ },
+ "filters": {
+  "castle": "🏰 Qaleler",
+  "arch": "🏺 Arheologiya",
+  "lmi": "🏷️ LMI kodlu"
+ }
+}

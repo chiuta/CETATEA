@@ -1,0 +1,67 @@
+{
+ "tagline": "fortalezas, castillos y yacimientos arqueológicos",
+ "singular": "Sitio",
+ "fields": {
+  "historic": "Tipo histórico",
+  "castle_type": "Tipo de castillo",
+  "site_type": "Tipo de sitio",
+  "start_date": "Data de",
+  "ref:RO:lmi": "Código de patrimonio LMI",
+  "opening_hours": "Horario",
+  "fee": "De pago",
+  "phone": "Teléfono",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ Se puede visitar",
+  "closed": "🚧 Cerrado o en obras",
+  "danger": "⚠️ Acceso peligroso"
+ },
+ "landing": {
+  "headline": "¿Hay alguna fortaleza cerca?",
+  "lead": "Fortalezas, castillos, ruinas y yacimientos arqueológicos de Rumanía según OpenStreetMap. Algunos son solo huellas en el terreno.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideas de excursión",
+    "Mira qué te pilla de camino y abre la navegación."
+   ],
+   [
+    "⚠️",
+    "Cuidado con las ruinas",
+    "Indica un acceso peligroso o un sitio cerrado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Puedo visitar todos los puntos?",
+    "No. Consulta el acceso y el horario con el responsable del sitio y respeta las señales."
+   ],
+   [
+    "¿Puedo buscar objetos en un yacimiento?",
+    "No excaves ni te lleves nada. Si encuentras algo, avisa a las autoridades."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castillo",
+  "fort": "fuerte",
+  "ruins": "ruinas",
+  "archaeological_site": "yacimiento arqueológico",
+  "defensive": "defensivo",
+  "stately": "residencia señorial",
+  "fortress": "fortaleza",
+  "manor": "casa solariega",
+  "palace": "palacio",
+  "fortification": "fortificación",
+  "tumulus": "túmulo",
+  "settlement": "asentamiento",
+  "yes": "sí",
+  "no": "no"
+ },
+ "filters": {
+  "castle": "🏰 Castillos",
+  "arch": "🏺 Arqueología",
+  "lmi": "🏷️ Con código LMI"
+ }
+}

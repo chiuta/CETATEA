@@ -1,0 +1,67 @@
+{
+ "tagline": "cetăci, kastelur thaj arheologikane thana",
+ "singular": "Than",
+ "fields": {
+  "historic": "Historiko tipo",
+  "castle_type": "Kastelosqo tipo",
+  "site_type": "Thanesqo tipo",
+  "start_date": "Andar",
+  "ref:RO:lmi": "LMI patrimoniesqo kodo",
+  "opening_hours": "Programo",
+  "fee": "Pokinimos",
+  "phone": "Telefono",
+  "website": "Web-rig"
+ },
+ "reports": {
+  "ok": "✅ Śaj dikhel pes",
+  "closed": "🚧 Phandlo vaj kerel pes buti",
+  "danger": "⚠️ Darano aresipen"
+ },
+ "landing": {
+  "headline": "Si vareći cetăca paśe?",
+  "lead": "Cetăci, kastelur, ruine thaj arheologikane thana ande Rumùnia andar OpenStreetMap. Varesave si numa śene ande phuv.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideje vaś drom",
+    "Dikh so si pe ćiro drom thaj phuter i navigàcia."
+   ],
+   [
+    "⚠️",
+    "Sama ando ruine",
+    "Śaj ramos darano aresipen vaj phandlo than."
+   ]
+  ],
+  "faq": [
+   [
+    "Śaj dikhav svako than?",
+    "Na. Dikh o aresipen thaj o programo kaθe o gaʒo savo ʒanel pal o than thaj śun e semnur."
+   ],
+   [
+    "Śaj rodav bută ando than?",
+    "Na xandar thaj na le khanć. Te arakhes vareso, phen e autoritetenqe."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kastèlo",
+  "fort": "fòrto",
+  "ruins": "ruine",
+  "archaeological_site": "arheologikano than",
+  "defensive": "arakhimasqo",
+  "stately": "baro kher",
+  "fortress": "cetăca",
+  "manor": "konàko",
+  "palace": "palàto",
+  "fortification": "fortifikàcia",
+  "tumulus": "tumulùso",
+  "settlement": "gav purano",
+  "yes": "va",
+  "no": "na"
+ },
+ "filters": {
+  "castle": "🏰 Kastelur",
+  "arch": "🏺 Arheològia",
+  "lmi": "🏷️ LMI kodosa"
+ }
+}

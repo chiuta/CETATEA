@@ -1,0 +1,67 @@
+{
+ "tagline": "fortesa, kështjella dhe vende arkeologjike",
+ "singular": "Objekt",
+ "fields": {
+  "historic": "Lloji historik",
+  "castle_type": "Lloji i kështjellës",
+  "site_type": "Lloji i vendit",
+  "start_date": "Datohet",
+  "ref:RO:lmi": "Kodi i trashëgimisë LMI",
+  "opening_hours": "Orari",
+  "fee": "Me pagesë",
+  "phone": "Telefoni",
+  "website": "Faqja web"
+ },
+ "reports": {
+  "ok": "✅ Mund të vizitohet",
+  "closed": "🚧 Mbyllur ose në punime",
+  "danger": "⚠️ Qasje e pasigurt"
+ },
+ "landing": {
+  "headline": "Ka ndonjë fortesë afër?",
+  "lead": "Fortesa, kështjella, rrënoja dhe vende arkeologjike në Rumani nga OpenStreetMap. Disa janë vetëm gjurmë në tokë.",
+  "cards": [
+   [
+    "🗺️",
+    "Ide për udhëtim",
+    "Shiko çfarë ka rrugës dhe hap navigimin."
+   ],
+   [
+    "⚠️",
+    "Kujdes me rrënojat",
+    "Shëno një qasje të pasigurt ose një vend të mbyllur."
+   ]
+  ],
+  "faq": [
+   [
+    "A mund të vizitoj çdo pikë?",
+    "Jo. Kontrollo qasjen dhe orarin te administratori i vendit dhe zbato tabelat aty."
+   ],
+   [
+    "A mund të kërkoj objekte në një vend arkeologjik?",
+    "Mos gërmo dhe mos merr asgjë. Nëse gjen diçka, njofto autoritetet."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kështjellë",
+  "fort": "fort",
+  "ruins": "rrënoja",
+  "archaeological_site": "vend arkeologjik",
+  "defensive": "mbrojtëse",
+  "stately": "rezidencë fisnike",
+  "fortress": "fortesë",
+  "manor": "çiflig feudal",
+  "palace": "pallat",
+  "fortification": "fortifikim",
+  "tumulus": "tumë",
+  "settlement": "vendbanim",
+  "yes": "po",
+  "no": "jo"
+ },
+ "filters": {
+  "castle": "🏰 Kështjella",
+  "arch": "🏺 Arkeologji",
+  "lmi": "🏷️ Me kod LMI"
+ }
+}

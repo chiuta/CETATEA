@@ -1,0 +1,67 @@
+{
+ "tagline": "pevnosti, hrady a archeologické náleziská",
+ "singular": "Lokalita",
+ "fields": {
+  "historic": "Historický typ",
+  "castle_type": "Druh hradu",
+  "site_type": "Druh lokality",
+  "start_date": "Datovanie",
+  "ref:RO:lmi": "Kód pamiatky LMI",
+  "opening_hours": "Otváracie hodiny",
+  "fee": "Vstupné",
+  "phone": "Telefón",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ Dá sa navštíviť",
+  "closed": "🚧 Zatvorené alebo v rekonštrukcii",
+  "danger": "⚠️ Nebezpečný prístup"
+ },
+ "landing": {
+  "headline": "Je nablízku nejaká pevnosť?",
+  "lead": "Pevnosti, hrady, ruiny a archeologické náleziská v Rumunsku z OpenStreetMap. Z niektorých zostali len stopy v teréne.",
+  "cards": [
+   [
+    "🗺️",
+    "Tipy na výlet",
+    "Pozri, čo máš po ceste, a otvor navigáciu."
+   ],
+   [
+    "⚠️",
+    "Pozor na ruiny",
+    "Zaznač nebezpečný prístup alebo zatvorenú lokalitu."
+   ]
+  ],
+  "faq": [
+   [
+    "Môžem navštíviť každý bod?",
+    "Nie. Prístup a otváracie hodiny si over u správcu lokality a rešpektuj značenie na mieste."
+   ],
+   [
+    "Môžem na lokalite hľadať predmety?",
+    "Nič nevykopávaj ani neber. Ak niečo nájdeš, oznám to úradom."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "hrad / zámok",
+  "fort": "fort",
+  "ruins": "ruiny",
+  "archaeological_site": "archeologické nálezisko",
+  "defensive": "obranný",
+  "stately": "šľachtické sídlo",
+  "fortress": "pevnosť",
+  "manor": "kaštieľ",
+  "palace": "palác",
+  "fortification": "opevnenie",
+  "tumulus": "mohyla",
+  "settlement": "sídlisko",
+  "yes": "áno",
+  "no": "nie"
+ },
+ "filters": {
+  "castle": "🏰 Hrady a zámky",
+  "arch": "🏺 Archeológia",
+  "lmi": "🏷️ S kódom LMI"
+ }
+}
