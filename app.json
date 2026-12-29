@@ -1,0 +1,365 @@
+{
+  "id": "cetatea",
+  "name": "CETATEA",
+  "tagline": "cetăți, castele și situri arheologice",
+  "singular": "Sit",
+  "icon": "🏰",
+  "color": "#5d1049",
+  "data": "https://chiuta.ro/vatra-date/cetatea/",
+  "tag": "vatra-cetatea",
+  "version": "0.6.0",
+  "fields": {
+    "historic": "Tip istoric",
+    "castle_type": "Fel de castel",
+    "site_type": "Fel de sit",
+    "start_date": "Datare",
+    "ref:RO:lmi": "Cod LMI",
+    "opening_hours": "Program",
+    "fee": "Cu taxă",
+    "phone": "Telefon",
+    "website": "Site"
+  },
+  "values": {
+    "castle": "castel / cetate",
+    "fort": "fort",
+    "ruins": "ruine",
+    "archaeological_site": "sit arheologic",
+    "defensive": "fortificat",
+    "stately": "reședință",
+    "fortress": "cetate",
+    "manor": "conac",
+    "palace": "palat",
+    "fortification": "fortificație",
+    "tumulus": "tumul",
+    "settlement": "așezare",
+    "yes": "da",
+    "no": "nu"
+  },
+  "reports": {
+    "ok": "✅ Se poate vizita",
+    "closed": "🚧 Închis sau în lucrări",
+    "danger": "⚠️ Acces periculos"
+  },
+  "bad": [
+    "closed",
+    "danger"
+  ],
+  "filters": [
+    {
+      "id": "castle",
+      "tag": "historic",
+      "value": "castle",
+      "label": "🏰 Castele și cetăți"
+    },
+    {
+      "id": "arch",
+      "tag": "historic",
+      "value": "archaeological_site",
+      "label": "🏺 Arheologie"
+    },
+    {
+      "id": "lmi",
+      "tag": "ref:RO:lmi",
+      "has": true,
+      "label": "🏷️ Cu cod LMI"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "fortresses, castles and archaeological sites",
+      "singular": "Site",
+      "fields": {
+        "historic": "Historic type",
+        "castle_type": "Castle type",
+        "site_type": "Site type",
+        "start_date": "Dates from",
+        "ref:RO:lmi": "LMI heritage code",
+        "opening_hours": "Hours",
+        "fee": "Fee",
+        "phone": "Phone",
+        "website": "Website"
+      },
+      "values": {
+        "castle": "castle",
+        "fort": "fort",
+        "ruins": "ruins",
+        "archaeological_site": "archaeological site",
+        "defensive": "defensive",
+        "stately": "stately home",
+        "fortress": "fortress",
+        "manor": "manor",
+        "palace": "palace",
+        "fortification": "fortification",
+        "tumulus": "tumulus",
+        "settlement": "settlement",
+        "yes": "yes",
+        "no": "no"
+      },
+      "reports": {
+        "ok": "✅ Can be visited",
+        "closed": "🚧 Closed or under works",
+        "danger": "⚠️ Unsafe access"
+      },
+      "filters": {
+        "castle": "🏰 Castles",
+        "arch": "🏺 Archaeology",
+        "lmi": "🏷️ With LMI code"
+      }
+    },
+    "hu": {
+      "tagline": "várak, kastélyok és régészeti lelőhelyek",
+      "singular": "Helyszín",
+      "fields": {
+        "historic": "Történeti típus",
+        "castle_type": "Vár fajtája",
+        "site_type": "Lelőhely fajtája",
+        "start_date": "Keletkezés",
+        "ref:RO:lmi": "LMI műemlékkód",
+        "opening_hours": "Nyitvatartás",
+        "fee": "Belépő/díj",
+        "phone": "Telefon",
+        "website": "Weboldal"
+      },
+      "values": {
+        "castle": "vár / kastély",
+        "fort": "erőd",
+        "ruins": "romok",
+        "archaeological_site": "régészeti lelőhely",
+        "defensive": "erődített",
+        "stately": "kastély",
+        "fortress": "erődítmény",
+        "manor": "udvarház",
+        "palace": "palota",
+        "fortification": "erődítés",
+        "tumulus": "halomsír",
+        "settlement": "település",
+        "yes": "igen",
+        "no": "nem"
+      },
+      "reports": {
+        "ok": "✅ Látogatható",
+        "closed": "🚧 Zárva vagy felújítás alatt",
+        "danger": "⚠️ Veszélyes megközelítés"
+      },
+      "filters": {
+        "castle": "🏰 Várak",
+        "arch": "🏺 Régészet",
+        "lmi": "🏷️ LMI-kóddal"
+      }
+    },
+    "de": {
+      "tagline": "Festungen, Schlösser und Ausgrabungsstätten",
+      "singular": "Stätte",
+      "fields": {
+        "historic": "Historischer Typ",
+        "castle_type": "Burgtyp",
+        "site_type": "Art der Fundstätte",
+        "start_date": "Entstanden",
+        "ref:RO:lmi": "LMI-Denkmalcode",
+        "opening_hours": "Öffnungszeiten",
+        "fee": "Gebührenpflichtig",
+        "phone": "Telefon",
+        "website": "Website"
+      },
+      "values": {
+        "castle": "Burg / Schloss",
+        "fort": "Fort",
+        "ruins": "Ruine",
+        "archaeological_site": "archäologische Stätte",
+        "defensive": "Wehrburg",
+        "stately": "Schloss",
+        "fortress": "Festung",
+        "manor": "Herrenhaus",
+        "palace": "Palast",
+        "fortification": "Befestigung",
+        "tumulus": "Hügelgrab",
+        "settlement": "Siedlung",
+        "yes": "ja",
+        "no": "nein"
+      },
+      "reports": {
+        "ok": "✅ Besichtigung möglich",
+        "closed": "🚧 Geschlossen oder Bauarbeiten",
+        "danger": "⚠️ Gefährlicher Zugang"
+      },
+      "filters": {
+        "castle": "🏰 Burgen und Schlösser",
+        "arch": "🏺 Archäologie",
+        "lmi": "🏷️ Mit LMI-Code"
+      }
+    },
+    "fr": {
+      "tagline": "forteresses, châteaux et sites archéologiques",
+      "singular": "Site",
+      "fields": {
+        "historic": "Type historique",
+        "castle_type": "Type de château",
+        "site_type": "Type de site",
+        "start_date": "Date",
+        "ref:RO:lmi": "Code LMI",
+        "opening_hours": "Horaires",
+        "fee": "Payant",
+        "phone": "Téléphone",
+        "website": "Site web"
+      },
+      "values": {
+        "castle": "château",
+        "fort": "fort",
+        "ruins": "ruines",
+        "archaeological_site": "site archéologique",
+        "defensive": "fortifié",
+        "stately": "demeure",
+        "fortress": "forteresse",
+        "manor": "manoir",
+        "palace": "palais",
+        "fortification": "fortification",
+        "tumulus": "tumulus",
+        "settlement": "habitat",
+        "yes": "oui",
+        "no": "non"
+      },
+      "reports": {
+        "ok": "✅ Visitable",
+        "closed": "🚧 Fermé ou en travaux",
+        "danger": "⚠️ Accès dangereux"
+      },
+      "filters": {
+        "castle": "🏰 Châteaux",
+        "arch": "🏺 Archéologie",
+        "lmi": "🏷️ Avec code LMI"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Ce cetate e prin apropiere?",
+      "lead": "Cetăți, castele, ruine și situri arheologice din România marcate în OpenStreetMap. Unele sunt doar urme în teren.",
+      "cards": [
+        [
+          "🗺️",
+          "Idei de drum",
+          "Vezi ce e pe traseul tău și deschide navigația."
+        ],
+        [
+          "⚠️",
+          "Atenție la ruine",
+          "Poți nota un acces periculos sau un loc închis."
+        ]
+      ],
+      "faq": [
+        [
+          "Pot vizita orice punct?",
+          "Nu. Verifică accesul și programul la administrator și respectă interdicțiile de la fața locului."
+        ],
+        [
+          "Pot căuta obiecte în sit?",
+          "Nu lua și nu săpa nimic. Dacă găsești ceva, anunță autoritățile."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Any fortress nearby?",
+      "lead": "Fortresses, castles, ruins and archaeological sites in Romania from OpenStreetMap. Some are only traces in the ground.",
+      "cards": [
+        [
+          "🗺️",
+          "Trip ideas",
+          "See what is on your way and open navigation."
+        ],
+        [
+          "⚠️",
+          "Mind the ruins",
+          "Note unsafe access or a closed site."
+        ]
+      ],
+      "faq": [
+        [
+          "Can I visit every point?",
+          "No. Check access and hours with the site manager and obey signs on site."
+        ],
+        [
+          "May I search for objects on a site?",
+          "Do not dig or take anything. If you find something, tell the authorities."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Van vár a közelben?",
+      "lead": "Romániai várak, kastélyok, romok és régészeti lelőhelyek az OpenStreetMapből. Némelyik csak nyom a terepen.",
+      "cards": [
+        [
+          "🗺️",
+          "Kirándulásötletek",
+          "Nézd meg, mi esik útba, és indítsd a navigációt."
+        ],
+        [
+          "⚠️",
+          "Vigyázat a romoknál",
+          "Jelezheted a veszélyes vagy lezárt helyet."
+        ]
+      ],
+      "faq": [
+        [
+          "Minden pont látogatható?",
+          "Nem. Kérdezd meg a kezelőt, és tartsd be a helyszíni tiltásokat."
+        ],
+        [
+          "Kereshetek tárgyakat a lelőhelyen?",
+          "Ne áss és ne vigyél el semmit. Ha találsz valamit, szólj a hatóságoknak."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Gibt es eine Burg in der Nähe?",
+      "lead": "Festungen, Schlösser, Ruinen und Fundstätten in Rumänien aus OpenStreetMap. Manche sind nur Spuren im Gelände.",
+      "cards": [
+        [
+          "🗺️",
+          "Ausflugsideen",
+          "Sieh, was am Weg liegt, und starte die Navigation."
+        ],
+        [
+          "⚠️",
+          "Vorsicht bei Ruinen",
+          "Melde Gefahren oder Sperrungen."
+        ]
+      ],
+      "faq": [
+        [
+          "Kann ich jeden Punkt besuchen?",
+          "Nein. Zugang und Zeiten beim Betreiber prüfen und Verbote vor Ort beachten."
+        ],
+        [
+          "Darf ich dort nach Funden suchen?",
+          "Nichts ausgraben oder mitnehmen. Funde den Behörden melden."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Un château près d’ici ?",
+      "lead": "Forteresses, châteaux, ruines et sites archéologiques de Roumanie d’après OpenStreetMap. Certains ne sont que des traces.",
+      "cards": [
+        [
+          "🗺️",
+          "Idées de sortie",
+          "Voyez ce qui est sur votre route et lancez la navigation."
+        ],
+        [
+          "⚠️",
+          "Prudence dans les ruines",
+          "Signalez un danger ou une fermeture."
+        ]
+      ],
+      "faq": [
+        [
+          "Tout est-il visitable ?",
+          "Non. Vérifiez auprès du gestionnaire et respectez les interdictions sur place."
+        ],
+        [
+          "Puis-je chercher des objets ?",
+          "Ne creusez pas et n’emportez rien. Signalez toute découverte aux autorités."
+        ]
+      ]
+    }
+  }
+}
