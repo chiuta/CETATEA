@@ -1,0 +1,67 @@
+{
+ "tagline": "fortaleses, castells i jaciments",
+ "singular": "Jaciment",
+ "fields": {
+  "historic": "Tipus històric",
+  "castle_type": "Tipus de castell",
+  "site_type": "Tipus de jaciment",
+  "start_date": "Època",
+  "ref:RO:lmi": "Codi patrimonial LMI",
+  "opening_hours": "Horari",
+  "fee": "Entrada",
+  "phone": "Telèfon",
+  "website": "Lloc web"
+ },
+ "reports": {
+  "ok": "✅ Visitable",
+  "closed": "🚧 Tancat o en obres",
+  "danger": "⚠️ Accés perillós"
+ },
+ "landing": {
+  "headline": "Hi ha alguna fortalesa a prop?",
+  "lead": "Fortaleses, castells, ruïnes i jaciments arqueològics de Romania des d'OpenStreetMap. Alguns només són traces al terreny.",
+  "cards": [
+   [
+    "🗺️",
+    "Idea d'excursió",
+    "Mireu què hi ha de camí i obriu la navegació."
+   ],
+   [
+    "⚠️",
+    "Compte a les ruïnes",
+    "Anoteu un accés perillós o un lloc tancat."
+   ]
+  ],
+  "faq": [
+   [
+    "Es poden visitar tots els punts?",
+    "No. Comproveu l'accés i l'horari amb l'administrador i respecteu els rètols del lloc."
+   ],
+   [
+    "Puc buscar objectes en un jaciment?",
+    "No excaveu ni us emporteu res. Si trobeu un objecte, aviseu les autoritats."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castell",
+  "fort": "fort",
+  "ruins": "ruïnes",
+  "archaeological_site": "jaciment arqueològic",
+  "defensive": "defensiu",
+  "stately": "casa senyorial",
+  "fortress": "fortalesa",
+  "manor": "mansió",
+  "palace": "palau",
+  "fortification": "fortificació",
+  "tumulus": "túmul",
+  "settlement": "poblat antic",
+  "yes": "sí",
+  "no": "no"
+ },
+ "filters": {
+  "castle": "🏰 Castells",
+  "arch": "🏺 Arqueologia",
+  "lmi": "🏷️ Amb codi LMI"
+ }
+}
