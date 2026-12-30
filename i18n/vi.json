@@ -1,0 +1,67 @@
+{
+ "tagline": "pháo đài, lâu đài và di chỉ khảo cổ",
+ "singular": "Di chỉ",
+ "fields": {
+  "historic": "Loại di tích",
+  "castle_type": "Loại lâu đài",
+  "site_type": "Loại di chỉ",
+  "start_date": "Niên đại",
+  "ref:RO:lmi": "Mã di sản LMI",
+  "opening_hours": "Giờ mở cửa",
+  "fee": "Phí vào cửa",
+  "phone": "Điện thoại",
+  "website": "Trang web"
+ },
+ "reports": {
+  "ok": "✅ Tham quan được",
+  "closed": "🚧 Đóng hoặc đang sửa",
+  "danger": "⚠️ Lối vào không an toàn"
+ },
+ "landing": {
+  "headline": "Gần đây có pháo đài nào?",
+  "lead": "Pháo đài, lâu đài, phế tích và di chỉ khảo cổ ở Romania từ OpenStreetMap. Một số chỉ còn là dấu vết dưới đất.",
+  "cards": [
+   [
+    "🗺️",
+    "Gợi ý chuyến đi",
+    "Xem trên đường có gì và mở chỉ đường."
+   ],
+   [
+    "⚠️",
+    "Cẩn thận ở phế tích",
+    "Ghi nhận lối vào không an toàn hoặc nơi đã đóng."
+   ]
+  ],
+  "faq": [
+   [
+    "Điểm nào cũng tham quan được không?",
+    "Không. Hỏi đơn vị quản lý về lối vào, giờ mở cửa và tuân theo biển báo tại chỗ."
+   ],
+   [
+    "Tôi được tìm đồ vật ở di chỉ không?",
+    "Đừng đào hay lấy bất cứ thứ gì. Nếu tìm thấy vật gì, hãy báo chính quyền."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "lâu đài",
+  "fort": "đồn lũy",
+  "ruins": "phế tích",
+  "archaeological_site": "di chỉ khảo cổ",
+  "defensive": "phòng thủ",
+  "stately": "dinh thự",
+  "fortress": "pháo đài",
+  "manor": "trang viên",
+  "palace": "cung điện",
+  "fortification": "công sự",
+  "tumulus": "gò mộ",
+  "settlement": "khu cư trú cổ",
+  "yes": "có",
+  "no": "không"
+ },
+ "filters": {
+  "castle": "🏰 Lâu đài",
+  "arch": "🏺 Khảo cổ",
+  "lmi": "🏷️ Có mã LMI"
+ }
+}
