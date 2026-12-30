@@ -1,0 +1,67 @@
+{
+ "tagline": "kubu, istana dan tapak arkeologi",
+ "singular": "Tapak",
+ "fields": {
+  "historic": "Jenis sejarah",
+  "castle_type": "Jenis istana",
+  "site_type": "Jenis tapak",
+  "start_date": "Tempoh",
+  "ref:RO:lmi": "Kod warisan LMI",
+  "opening_hours": "Waktu operasi",
+  "fee": "Bayaran masuk",
+  "phone": "Telefon",
+  "website": "Laman web"
+ },
+ "reports": {
+  "ok": "✅ Boleh dilawati",
+  "closed": "🚧 Ditutup atau dalam kerja",
+  "danger": "⚠️ Akses tidak selamat"
+ },
+ "landing": {
+  "headline": "Ada kubu berdekatan?",
+  "lead": "Kubu, istana, runtuhan dan tapak arkeologi di Romania daripada OpenStreetMap. Sesetengahnya hanya tinggal kesan di tanah.",
+  "cards": [
+   [
+    "🗺️",
+    "Idea lawatan",
+    "Lihat apa yang ada di jalan anda dan buka navigasi."
+   ],
+   [
+    "⚠️",
+    "Berhati-hati di runtuhan",
+    "Catat akses tidak selamat atau tapak yang ditutup."
+   ]
+  ],
+  "faq": [
+   [
+    "Bolehkah setiap titik dilawati?",
+    "Tidak. Semak akses dan waktu dengan pentadbir, dan patuhi papan tanda di situ."
+   ],
+   [
+    "Bolehkah saya mencari objek di tapak?",
+    "Jangan gali atau ambil apa-apa. Jika anda menjumpai sesuatu, beritahu pihak berkuasa."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "istana",
+  "fort": "kubu",
+  "ruins": "runtuhan",
+  "archaeological_site": "tapak arkeologi",
+  "defensive": "pertahanan",
+  "stately": "rumah agam",
+  "fortress": "kota",
+  "manor": "rumah besar",
+  "palace": "istana raja",
+  "fortification": "perkubuan",
+  "tumulus": "busut kubur",
+  "settlement": "penempatan lama",
+  "yes": "ya",
+  "no": "tidak"
+ },
+ "filters": {
+  "castle": "🏰 Istana",
+  "arch": "🏺 Arkeologi",
+  "lmi": "🏷️ Berkod LMI"
+ }
+}
