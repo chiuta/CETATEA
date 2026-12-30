@@ -1,0 +1,67 @@
+{
+ "tagline": "mga kuta, kastilyo at arkeolohikong lugar",
+ "singular": "Lugar",
+ "fields": {
+  "historic": "Uri sa kasaysayan",
+  "castle_type": "Uri ng kastilyo",
+  "site_type": "Uri ng lugar",
+  "start_date": "Mula pa noong",
+  "ref:RO:lmi": "Kodigo ng pamanang LMI",
+  "opening_hours": "Oras",
+  "fee": "Bayad",
+  "phone": "Telepono",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Maaaring bisitahin",
+  "closed": "🚧 Sarado o may ginagawa",
+  "danger": "⚠️ Delikadong daanan"
+ },
+ "landing": {
+  "headline": "May kuta bang malapit?",
+  "lead": "Mga kuta, kastilyo, guho at arkeolohikong lugar sa Romania mula sa OpenStreetMap. Ang ilan ay mga bakas na lang sa lupa.",
+  "cards": [
+   [
+    "🗺️",
+    "Mga ideya sa biyahe",
+    "Tingnan kung ano ang nasa daan mo at buksan ang navigation."
+   ],
+   [
+    "⚠️",
+    "Mag-ingat sa mga guho",
+    "Itala ang delikadong daanan o saradong lugar."
+   ]
+  ],
+  "faq": [
+   [
+    "Mabibisita ko ba ang bawat punto?",
+    "Hindi. Alamin ang access at oras sa namamahala ng lugar at sundin ang mga karatula roon."
+   ],
+   [
+    "Puwede ba akong maghanap ng mga bagay sa isang lugar?",
+    "Huwag maghukay o kumuha ng anuman. Kung may makita ka, ipaalam sa mga awtoridad."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kastilyo",
+  "fort": "muog",
+  "ruins": "mga guho",
+  "archaeological_site": "arkeolohikong lugar",
+  "defensive": "pandepensa",
+  "stately": "marangyang mansiyon",
+  "fortress": "kuta",
+  "manor": "mansiyon",
+  "palace": "palasyo",
+  "fortification": "tanggulan",
+  "tumulus": "tumulus",
+  "settlement": "pamayanan",
+  "yes": "oo",
+  "no": "hindi"
+ },
+ "filters": {
+  "castle": "🏰 Mga kastilyo",
+  "arch": "🏺 Arkeolohiya",
+  "lmi": "🏷️ May kodigong LMI"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "tagline": "festninger, slott og arkeologiske funnsteder",
+ "singular": "Lokalitet",
+ "fields": {
+  "historic": "Historisk type",
+  "castle_type": "Type slott",
+  "site_type": "Type lokalitet",
+  "start_date": "Datert til",
+  "ref:RO:lmi": "LMI-kulturminnekode",
+  "opening_hours": "Åpningstider",
+  "fee": "Avgift",
+  "phone": "Telefon",
+  "website": "Nettsted"
+ },
+ "reports": {
+  "ok": "✅ Kan besøkes",
+  "closed": "🚧 Stengt eller under arbeid",
+  "danger": "⚠️ Utrygg atkomst"
+ },
+ "landing": {
+  "headline": "Er det en festning i nærheten?",
+  "lead": "Festninger, slott, ruiner og arkeologiske funnsteder i Romania fra OpenStreetMap. Noen er bare spor i bakken.",
+  "cards": [
+   [
+    "🗺️",
+    "Turideer",
+    "Se hva som ligger langs veien og åpne navigasjonen."
+   ],
+   [
+    "⚠️",
+    "Pass deg i ruinene",
+    "Meld fra om utrygg atkomst eller et stengt sted."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg besøke alle punktene?",
+    "Nei. Sjekk atkomst og åpningstider med den som forvalter stedet, og følg skiltene på stedet."
+   ],
+   [
+    "Får jeg lete etter gjenstander på en lokalitet?",
+    "Ikke grav og ikke ta med deg noe. Hvis du finner noe, meld fra til myndighetene."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "slott",
+  "fort": "fort",
+  "ruins": "ruiner",
+  "archaeological_site": "arkeologisk funnsted",
+  "defensive": "forsvarsverk",
+  "stately": "herskapshus",
+  "fortress": "festning",
+  "manor": "herregård",
+  "palace": "palass",
+  "fortification": "befestning",
+  "tumulus": "gravhaug",
+  "settlement": "boplass",
+  "yes": "ja",
+  "no": "nei"
+ },
+ "filters": {
+  "castle": "🏰 Slott",
+  "arch": "🏺 Arkeologi",
+  "lmi": "🏷️ Med LMI-kode"
+ }
+}
