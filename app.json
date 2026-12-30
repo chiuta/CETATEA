@@ -7,7 +7,7 @@
   "color": "#5d1049",
   "data": "https://chiuta.ro/vatra-date/cetatea/",
   "tag": "vatra-cetatea",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "fields": {
     "historic": "Tip istoric",
     "castle_type": "Fel de castel",

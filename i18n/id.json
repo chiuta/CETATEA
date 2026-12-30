@@ -1,0 +1,67 @@
+{
+ "tagline": "benteng, kastel, dan situs arkeologi",
+ "singular": "Situs",
+ "fields": {
+  "historic": "Jenis sejarah",
+  "castle_type": "Jenis kastel",
+  "site_type": "Jenis situs",
+  "start_date": "Bertanggal",
+  "ref:RO:lmi": "Kode warisan LMI",
+  "opening_hours": "Jam buka",
+  "fee": "Tiket masuk",
+  "phone": "Telepon",
+  "website": "Situs web"
+ },
+ "reports": {
+  "ok": "✅ Bisa dikunjungi",
+  "closed": "🚧 Tutup atau sedang diperbaiki",
+  "danger": "⚠️ Akses tidak aman"
+ },
+ "landing": {
+  "headline": "Ada benteng di dekat sini?",
+  "lead": "Benteng, kastel, reruntuhan, dan situs arkeologi di Rumania dari OpenStreetMap. Sebagian hanya berupa jejak di tanah.",
+  "cards": [
+   [
+    "🗺️",
+    "Ide perjalanan",
+    "Lihat apa yang ada di jalur Anda dan buka navigasi."
+   ],
+   [
+    "⚠️",
+    "Hati-hati dengan reruntuhan",
+    "Catat akses tidak aman atau situs yang tutup."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah semua titik bisa dikunjungi?",
+    "Tidak. Periksa akses dan jam buka ke pengelola situs dan patuhi rambu di tempat."
+   ],
+   [
+    "Bolehkah saya mencari benda di situs?",
+    "Jangan menggali atau mengambil apa pun. Jika menemukan sesuatu, beri tahu pihak berwenang."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kastel",
+  "fort": "kubu",
+  "ruins": "reruntuhan",
+  "archaeological_site": "situs arkeologi",
+  "defensive": "pertahanan",
+  "stately": "rumah bangsawan",
+  "fortress": "benteng",
+  "manor": "rumah tuan tanah",
+  "palace": "istana",
+  "fortification": "perbentengan",
+  "tumulus": "tumulus",
+  "settlement": "permukiman",
+  "yes": "ya",
+  "no": "tidak"
+ },
+ "filters": {
+  "castle": "🏰 Kastel",
+  "arch": "🏺 Arkeologi",
+  "lmi": "🏷️ Berkode LMI"
+ }
+}
