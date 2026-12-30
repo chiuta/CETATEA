@@ -1,0 +1,67 @@
+{
+ "tagline": "tvirtovės, pilys ir archeologinės vietos",
+ "singular": "Objektas",
+ "fields": {
+  "historic": "Istorinis tipas",
+  "castle_type": "Pilies tipas",
+  "site_type": "Objekto tipas",
+  "start_date": "Datuojama",
+  "ref:RO:lmi": "LMI paveldo kodas",
+  "opening_hours": "Darbo laikas",
+  "fee": "Mokestis",
+  "phone": "Telefonas",
+  "website": "Svetainė"
+ },
+ "reports": {
+  "ok": "✅ Galima lankyti",
+  "closed": "🚧 Uždaryta ar tvarkoma",
+  "danger": "⚠️ Nesaugus priėjimas"
+ },
+ "landing": {
+  "headline": "Ar netoliese yra tvirtovė?",
+  "lead": "Tvirtovės, pilys, griuvėsiai ir archeologinės vietos Rumunijoje iš OpenStreetMap. Kai kurių likę tik pėdsakai žemėje.",
+  "cards": [
+   [
+    "🗺️",
+    "Išvykų idėjos",
+    "Pažiūrėkite, kas pakeliui, ir atverkite navigaciją."
+   ],
+   [
+    "⚠️",
+    "Atsargiai griuvėsiuose",
+    "Pažymėkite nesaugų priėjimą ar uždarytą vietą."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar galima aplankyti kiekvieną tašką?",
+    "Ne. Prieigą ir laiką tikrinkite pas prižiūrėtoją ir paisykite ženklų vietoje."
+   ],
+   [
+    "Ar galima archeologinėje vietoje ieškoti daiktų?",
+    "Nekaskite ir nieko neimkite. Ką nors radę, praneškite valdžios įstaigoms."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "pilis",
+  "fort": "fortas",
+  "ruins": "griuvėsiai",
+  "archaeological_site": "archeologinė vietovė",
+  "defensive": "gynybinis statinys",
+  "stately": "dvaro rūmai",
+  "fortress": "tvirtovė",
+  "manor": "dvaras",
+  "palace": "rūmai",
+  "fortification": "įtvirtinimas",
+  "tumulus": "pilkapis",
+  "settlement": "gyvenvietė",
+  "yes": "taip",
+  "no": "ne"
+ },
+ "filters": {
+  "castle": "🏰 Pilys",
+  "arch": "🏺 Archeologija",
+  "lmi": "🏷️ Su LMI kodu"
+ }
+}

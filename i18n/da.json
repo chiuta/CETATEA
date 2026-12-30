@@ -1,0 +1,67 @@
+{
+ "tagline": "fæstninger, slotte og arkæologiske steder",
+ "singular": "Lokalitet",
+ "fields": {
+  "historic": "Historisk type",
+  "castle_type": "Type borg",
+  "site_type": "Type lokalitet",
+  "start_date": "Dateret til",
+  "ref:RO:lmi": "LMI-fredningskode",
+  "opening_hours": "Åbningstider",
+  "fee": "Entré",
+  "phone": "Telefon",
+  "website": "Hjemmeside"
+ },
+ "reports": {
+  "ok": "✅ Kan besøges",
+  "closed": "🚧 Lukket eller under arbejde",
+  "danger": "⚠️ Usikker adgang"
+ },
+ "landing": {
+  "headline": "Er der en fæstning i nærheden?",
+  "lead": "Fæstninger, slotte, ruiner og arkæologiske steder i Rumænien fra OpenStreetMap. Nogle er kun spor i jorden.",
+  "cards": [
+   [
+    "🗺️",
+    "Udflugtsidéer",
+    "Se, hvad der ligger på vejen, og start navigationen."
+   ],
+   [
+    "⚠️",
+    "Pas på ruinerne",
+    "Notér usikker adgang eller et lukket sted."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg besøge alle punkter?",
+    "Nej. Tjek adgang og åbningstider hos forvalteren, og følg skiltningen på stedet."
+   ],
+   [
+    "Må jeg lede efter genstande på et fundsted?",
+    "Grav ikke, og tag intet med. Finder du noget, så giv myndighederne besked."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "slot",
+  "fort": "fort",
+  "ruins": "ruiner",
+  "archaeological_site": "arkæologisk lokalitet",
+  "defensive": "forsvarsanlæg",
+  "stately": "herregård",
+  "fortress": "fæstning",
+  "manor": "herresæde",
+  "palace": "palads",
+  "fortification": "befæstning",
+  "tumulus": "gravhøj",
+  "settlement": "boplads",
+  "yes": "ja",
+  "no": "nej"
+ },
+ "filters": {
+  "castle": "🏰 Slotte",
+  "arch": "🏺 Arkæologi",
+  "lmi": "🏷️ Med LMI-kode"
+ }
+}

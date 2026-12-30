@@ -1,0 +1,67 @@
+{
+ "tagline": "forten, kastelen en archeologische vindplaatsen",
+ "singular": "Vindplaats",
+ "fields": {
+  "historic": "Historisch type",
+  "castle_type": "Soort kasteel",
+  "site_type": "Soort vindplaats",
+  "start_date": "Dateert van",
+  "ref:RO:lmi": "LMI-erfgoedcode",
+  "opening_hours": "Openingstijden",
+  "fee": "Toegangsprijs",
+  "phone": "Telefoon",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Te bezoeken",
+  "closed": "🚧 Gesloten of werkzaamheden",
+  "danger": "⚠️ Onveilige toegang"
+ },
+ "landing": {
+  "headline": "Een fort in de buurt?",
+  "lead": "Forten, kastelen, ruïnes en archeologische vindplaatsen in Roemenië uit OpenStreetMap. Sommige zijn slechts sporen in de grond.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideeën voor uitstapjes",
+    "Zie wat er op je route ligt en start de navigatie."
+   ],
+   [
+    "⚠️",
+    "Let op de ruïnes",
+    "Noteer onveilige toegang of een gesloten plek."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan ik elk punt bezoeken?",
+    "Nee. Vraag de beheerder naar toegang en tijden en volg de borden ter plaatse."
+   ],
+   [
+    "Mag ik op een vindplaats naar voorwerpen zoeken?",
+    "Graaf niet en neem niets mee. Vind je iets, meld het bij de autoriteiten."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kasteel",
+  "fort": "fort",
+  "ruins": "ruïnes",
+  "archaeological_site": "archeologische vindplaats",
+  "defensive": "verdedigingswerk",
+  "stately": "landhuis",
+  "fortress": "vesting",
+  "manor": "herenhuis",
+  "palace": "paleis",
+  "fortification": "fortificatie",
+  "tumulus": "grafheuvel",
+  "settlement": "nederzetting",
+  "yes": "ja",
+  "no": "nee"
+ },
+ "filters": {
+  "castle": "🏰 Kastelen",
+  "arch": "🏺 Archeologie",
+  "lmi": "🏷️ Met LMI-code"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "tagline": "fortizzi, kastelli u siti arkeoloġiċi",
+ "singular": "Sit",
+ "fields": {
+  "historic": "Tip storiku",
+  "castle_type": "Tip ta’ kastell",
+  "site_type": "Tip ta’ sit",
+  "start_date": "Data tax-xogħol",
+  "ref:RO:lmi": "Kodiċi tal-wirt LMI",
+  "opening_hours": "Ħinijiet",
+  "fee": "Dħul bi ħlas",
+  "phone": "Telefon",
+  "website": "Sit web"
+ },
+ "reports": {
+  "ok": "✅ Jista’ jiġi miżjur",
+  "closed": "🚧 Magħluq jew taħt xogħlijiet",
+  "danger": "⚠️ Aċċess mhux sikur"
+ },
+ "landing": {
+  "headline": "Hemm xi fortizza fil-qrib?",
+  "lead": "Fortizzi, kastelli, rovini u siti arkeoloġiċi fir-Rumanija minn OpenStreetMap. Xi wħud huma biss traċċi fl-art.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideat għal ħarġiet",
+    "Ara x’hemm fi triqtek u iftaħ in-navigazzjoni."
+   ],
+   [
+    "⚠️",
+    "Oqgħod attent fir-rovini",
+    "Innota aċċess mhux sikur jew sit magħluq."
+   ]
+  ],
+  "faq": [
+   [
+    "Nista’ nżur kull punt?",
+    "Le. Iċċekkja l-aċċess u l-ħinijiet mal-amministratur u obdi s-sinjali fuq il-post."
+   ],
+   [
+    "Nista’ nfittex oġġetti f’sit?",
+    "Tħaffirx u tieħu xejn. Jekk issib xi ħaġa, għarraf lill-awtoritajiet."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kastell",
+  "fort": "forti",
+  "ruins": "rovini",
+  "archaeological_site": "sit arkeoloġiku",
+  "defensive": "struttura difensiva",
+  "stately": "dar sinjorili",
+  "fortress": "fortizza",
+  "manor": "villa antika",
+  "palace": "palazz",
+  "fortification": "fortifikazzjoni",
+  "tumulus": "tumulu",
+  "settlement": "insedjament",
+  "yes": "iva",
+  "no": "le"
+ },
+ "filters": {
+  "castle": "🏰 Kastelli",
+  "arch": "🏺 Arkeoloġija",
+  "lmi": "🏷️ B’kodiċi LMI"
+ }
+}

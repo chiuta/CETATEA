@@ -1,0 +1,67 @@
+{
+ "tagline": "fästningar, slott och fornlämningar",
+ "singular": "Lämning",
+ "fields": {
+  "historic": "Historisk typ",
+  "castle_type": "Typ av slott",
+  "site_type": "Typ av lämning",
+  "start_date": "Daterad",
+  "ref:RO:lmi": "LMI-kod för kulturarv",
+  "opening_hours": "Öppettider",
+  "fee": "Avgift",
+  "phone": "Telefon",
+  "website": "Webbplats"
+ },
+ "reports": {
+  "ok": "✅ Går att besöka",
+  "closed": "🚧 Stängt eller arbete pågår",
+  "danger": "⚠️ Osäker tillgång"
+ },
+ "landing": {
+  "headline": "Finns det en fästning i närheten?",
+  "lead": "Fästningar, slott, ruiner och fornlämningar i Rumänien från OpenStreetMap. Vissa är bara spår i marken.",
+  "cards": [
+   [
+    "🗺️",
+    "Utflyktstips",
+    "Se vad som finns längs vägen och starta navigeringen."
+   ],
+   [
+    "⚠️",
+    "Varsamt med ruinerna",
+    "Notera osäker tillgång eller stängd plats."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jag besöka alla punkter?",
+    "Nej. Kontrollera tillträde och tider med förvaltaren och följ skyltarna."
+   ],
+   [
+    "Får jag leta efter föremål på en fornlämning?",
+    "Gräv inte och ta inget. Hittar du något, meddela myndigheterna."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "slott",
+  "fort": "fort",
+  "ruins": "ruiner",
+  "archaeological_site": "fornlämning",
+  "defensive": "försvarsverk",
+  "stately": "herrgård",
+  "fortress": "fästning",
+  "manor": "säteri",
+  "palace": "palats",
+  "fortification": "befästning",
+  "tumulus": "gravhög",
+  "settlement": "boplats",
+  "yes": "ja",
+  "no": "nej"
+ },
+ "filters": {
+  "castle": "🏰 Slott",
+  "arch": "🏺 Arkeologi",
+  "lmi": "🏷️ Med LMI-kod"
+ }
+}

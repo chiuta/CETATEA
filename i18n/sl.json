@@ -1,0 +1,67 @@
+{
+ "tagline": "trdnjave, gradovi in arheološka najdišča",
+ "singular": "Najdišče",
+ "fields": {
+  "historic": "Zgodovinska vrsta",
+  "castle_type": "Vrsta gradu",
+  "site_type": "Vrsta najdišča",
+  "start_date": "Iz leta",
+  "ref:RO:lmi": "Koda dediščine LMI",
+  "opening_hours": "Delovni čas",
+  "fee": "Vstopnina",
+  "phone": "Telefon",
+  "website": "Spletna stran"
+ },
+ "reports": {
+  "ok": "✅ Možen obisk",
+  "closed": "🚧 Zaprto ali v delih",
+  "danger": "⚠️ Nevaren dostop"
+ },
+ "landing": {
+  "headline": "Je v bližini kakšna trdnjava?",
+  "lead": "Trdnjave, gradovi, ruševine in arheološka najdišča v Romuniji iz OpenStreetMap. Nekatera so le še sledi v zemlji.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideje za izlete",
+    "Poglejte, kaj je na poti, in odprite navigacijo."
+   ],
+   [
+    "⚠️",
+    "Previdno pri ruševinah",
+    "Zabeležite nevaren dostop ali zaprto najdišče."
+   ]
+  ],
+  "faq": [
+   [
+    "Lahko obiščem vsako točko?",
+    "Ne. Dostop in urnik preverite pri upravljavcu in upoštevajte table."
+   ],
+   [
+    "Smem na najdišču iskati predmete?",
+    "Ne kopljite in ničesar ne jemljite. Če kaj najdete, obvestite oblasti."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "grad",
+  "fort": "utrdba",
+  "ruins": "ruševine",
+  "archaeological_site": "arheološko najdišče",
+  "defensive": "obrambni objekt",
+  "stately": "graščina",
+  "fortress": "trdnjava",
+  "manor": "dvorec",
+  "palace": "palača",
+  "fortification": "utrdbeni sistem",
+  "tumulus": "gomila",
+  "settlement": "naselbina",
+  "yes": "da",
+  "no": "ne"
+ },
+ "filters": {
+  "castle": "🏰 Gradovi",
+  "arch": "🏺 Arheologija",
+  "lmi": "🏷️ S kodo LMI"
+ }
+}

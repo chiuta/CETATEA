@@ -1,0 +1,67 @@
+{
+ "tagline": "dúnfoirt, caisleáin agus láithreáin seandálaíochta",
+ "singular": "Láithreán",
+ "fields": {
+  "historic": "Cineál stairiúil",
+  "castle_type": "Cineál caisleáin",
+  "site_type": "Cineál láithreáin",
+  "start_date": "Dáta an tsaothair",
+  "ref:RO:lmi": "Cód oidhreachta LMI",
+  "opening_hours": "Uaireanta",
+  "fee": "Táille",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin"
+ },
+ "reports": {
+  "ok": "✅ Is féidir cuairt a thabhairt",
+  "closed": "🚧 Dúnta nó faoi oibreacha",
+  "danger": "⚠️ Rochtain neamhshábháilte"
+ },
+ "landing": {
+  "headline": "An bhfuil dúnfort in aice láimhe?",
+  "lead": "Dúnfoirt, caisleáin, fothracha agus láithreáin seandálaíochta sa Rómáin ó OpenStreetMap. Níl fágtha de chuid acu ach lorg sa talamh.",
+  "cards": [
+   [
+    "🗺️",
+    "Smaointe do thurais",
+    "Féach cad atá ar do bhealach agus oscail loingseoireacht."
+   ],
+   [
+    "⚠️",
+    "Seachain na fothracha",
+    "Tabhair faoi deara rochtain neamhshábháilte nó láithreán dúnta."
+   ]
+  ],
+  "faq": [
+   [
+    "An féidir liom cuairt a thabhairt ar gach pointe?",
+    "Ní féidir. Seiceáil rochtain agus uaireanta leis an mbainisteoir agus géill do na comharthaí."
+   ],
+   [
+    "An bhfuil cead agam rudaí a chuardach ar láithreán?",
+    "Ná tochail agus ná tóg aon rud. Má aimsíonn tú rud, inis do na húdaráis."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "caisleán",
+  "fort": "daingean",
+  "ruins": "fothracha",
+  "archaeological_site": "láithreán seandálaíochta",
+  "defensive": "struchtúr cosanta",
+  "stately": "teach mór",
+  "fortress": "dúnfort",
+  "manor": "teach tiarna",
+  "palace": "pálás",
+  "fortification": "daingniú",
+  "tumulus": "tuama",
+  "settlement": "lonnaíocht",
+  "yes": "tá",
+  "no": "níl"
+ },
+ "filters": {
+  "castle": "🏰 Caisleáin",
+  "arch": "🏺 Seandálaíocht",
+  "lmi": "🏷️ Le cód LMI"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "tagline": "kindlused, lossid ja muinaspaigad",
+ "singular": "Paik",
+ "fields": {
+  "historic": "Ajalooline tüüp",
+  "castle_type": "Lossi tüüp",
+  "site_type": "Paiga tüüp",
+  "start_date": "Pärineb aastast",
+  "ref:RO:lmi": "LMI muinsuskood",
+  "opening_hours": "Lahtiolekuajad",
+  "fee": "Piletiraha",
+  "phone": "Telefon",
+  "website": "Veebileht"
+ },
+ "reports": {
+  "ok": "✅ Saab külastada",
+  "closed": "🚧 Suletud või remondis",
+  "danger": "⚠️ Ohtlik ligipääs"
+ },
+ "landing": {
+  "headline": "Kas läheduses on kindlus?",
+  "lead": "Rumeenia kindlused, lossid, varemed ja muinaspaigad OpenStreetMapist. Mõnest on alles vaid jäljed pinnases.",
+  "cards": [
+   [
+    "🗺️",
+    "Matkaideed",
+    "Vaata, mis jääb teele, ja käivita navigatsioon."
+   ],
+   [
+    "⚠️",
+    "Ettevaatust varemetes",
+    "Märgi ohtlik ligipääs või suletud paik."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas iga punkti saab külastada?",
+    "Ei. Kontrolli ligipääsu ja aegu haldajalt ning järgi kohapealseid silte."
+   ],
+   [
+    "Kas muinaspaigas võib esemeid otsida?",
+    "Ära kaeva ega võta midagi kaasa. Leiust teata ametivõimudele."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "loss",
+  "fort": "fort",
+  "ruins": "varemed",
+  "archaeological_site": "muinaspaik",
+  "defensive": "kaitserajatis",
+  "stately": "härrastemaja",
+  "fortress": "kindlus",
+  "manor": "mõis",
+  "palace": "palee",
+  "fortification": "kindlustis",
+  "tumulus": "kääbas",
+  "settlement": "asulakoht",
+  "yes": "jah",
+  "no": "ei"
+ },
+ "filters": {
+  "castle": "🏰 Lossid",
+  "arch": "🏺 Arheoloogia",
+  "lmi": "🏷️ LMI-koodiga"
+ }
+}

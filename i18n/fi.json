@@ -1,0 +1,67 @@
+{
+ "tagline": "linnoitukset, linnat ja muinaisjäännökset",
+ "singular": "Kohde",
+ "fields": {
+  "historic": "Historiallinen tyyppi",
+  "castle_type": "Linnan tyyppi",
+  "site_type": "Kohteen tyyppi",
+  "start_date": "Ajoitus",
+  "ref:RO:lmi": "LMI-kulttuuriperintökoodi",
+  "opening_hours": "Aukioloajat",
+  "fee": "Pääsymaksu",
+  "phone": "Puhelin",
+  "website": "Verkkosivu"
+ },
+ "reports": {
+  "ok": "✅ Voi vierailla",
+  "closed": "🚧 Suljettu tai työn alla",
+  "danger": "⚠️ Vaarallinen kulku"
+ },
+ "landing": {
+  "headline": "Onko lähellä linnoitusta?",
+  "lead": "Romanian linnoitukset, linnat, rauniot ja muinaisjäännökset OpenStreetMapista. Joistakin on vain jälkiä maassa.",
+  "cards": [
+   [
+    "🗺️",
+    "Retki-ideat",
+    "Katso, mitä matkan varrella on, ja avaa navigointi."
+   ],
+   [
+    "⚠️",
+    "Varo raunioita",
+    "Merkitse vaarallinen kulku tai suljettu kohde."
+   ]
+  ],
+  "faq": [
+   [
+    "Voiko jokaisessa kohteessa vierailla?",
+    "Ei. Tarkista pääsy ja ajat kohteen hoitajalta ja noudata kylttejä."
+   ],
+   [
+    "Saako muinaisjäännökseltä etsiä esineitä?",
+    "Älä kaiva äläkä ota mitään. Jos löydät jotain, ilmoita viranomaisille."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "linna",
+  "fort": "linnake",
+  "ruins": "rauniot",
+  "archaeological_site": "muinaisjäännös",
+  "defensive": "puolustuslaitos",
+  "stately": "kartano",
+  "fortress": "linnoitus",
+  "manor": "herraskartano",
+  "palace": "palatsi",
+  "fortification": "varustus",
+  "tumulus": "hautakumpu",
+  "settlement": "asuinpaikka",
+  "yes": "kyllä",
+  "no": "ei"
+ },
+ "filters": {
+  "castle": "🏰 Linnat",
+  "arch": "🏺 Arkeologia",
+  "lmi": "🏷️ LMI-koodilla"
+ }
+}

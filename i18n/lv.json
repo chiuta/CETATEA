@@ -1,0 +1,67 @@
+{
+ "tagline": "cietokšņi, pilis un arheoloģiskās vietas",
+ "singular": "Objekts",
+ "fields": {
+  "historic": "Vēsturiskais tips",
+  "castle_type": "Pils tips",
+  "site_type": "Objekta tips",
+  "start_date": "Datējums",
+  "ref:RO:lmi": "LMI mantojuma kods",
+  "opening_hours": "Darba laiks",
+  "fee": "Ieejas maksa",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne"
+ },
+ "reports": {
+  "ok": "✅ Var apmeklēt",
+  "closed": "🚧 Slēgts vai remonts",
+  "danger": "⚠️ Nedroša piekļuve"
+ },
+ "landing": {
+  "headline": "Vai tuvumā ir cietoksnis?",
+  "lead": "Cietokšņi, pilis, drupas un arheoloģiskās vietas Rumānijā no OpenStreetMap. No dažām palikušas tikai pēdas zemē.",
+  "cards": [
+   [
+    "🗺️",
+    "Izbraukumu idejas",
+    "Apskati, kas ir pa ceļam, un atver navigāciju."
+   ],
+   [
+    "⚠️",
+    "Uzmanies drupās",
+    "Atzīmē nedrošu piekļuvi vai slēgtu objektu."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai var apmeklēt katru punktu?",
+    "Nē. Noskaidro piekļuvi un laikus pie apsaimniekotāja un ievēro zīmes."
+   ],
+   [
+    "Vai arheoloģiskā vietā drīkst meklēt priekšmetus?",
+    "Neroc un neko neņem. Ja ko atrodi, ziņo iestādēm."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "pils",
+  "fort": "forts",
+  "ruins": "drupas",
+  "archaeological_site": "arheoloģiskā vieta",
+  "defensive": "aizsardzības būve",
+  "stately": "muižas nams",
+  "fortress": "cietoksnis",
+  "manor": "muiža",
+  "palace": "palāts",
+  "fortification": "nocietinājums",
+  "tumulus": "uzkalns",
+  "settlement": "apmetne",
+  "yes": "jā",
+  "no": "nē"
+ },
+ "filters": {
+  "castle": "🏰 Pilis",
+  "arch": "🏺 Arheoloģija",
+  "lmi": "🏷️ Ar LMI kodu"
+ }
+}
