@@ -1,0 +1,67 @@
+{
+ "tagline": "ngome, makasri na maeneo ya akiolojia",
+ "singular": "Eneo",
+ "fields": {
+  "historic": "Aina ya kihistoria",
+  "castle_type": "Aina ya kasri",
+  "site_type": "Aina ya eneo",
+  "start_date": "Ya tangu",
+  "ref:RO:lmi": "Msimbo wa urithi LMI",
+  "opening_hours": "Saa za kazi",
+  "fee": "Kiingilio",
+  "phone": "Simu",
+  "website": "Tovuti"
+ },
+ "reports": {
+  "ok": "✅ Inaweza kutembelewa",
+  "closed": "🚧 Imefungwa au inakarabatiwa",
+  "danger": "⚠️ Ufikiaji si salama"
+ },
+ "landing": {
+  "headline": "Kuna ngome karibu?",
+  "lead": "Ngome, makasri, magofu na maeneo ya akiolojia nchini Romania kutoka OpenStreetMap. Baadhi ni alama tu ardhini.",
+  "cards": [
+   [
+    "🗺️",
+    "Mawazo ya safari",
+    "Tazama kilicho njiani mwako na ufungue uelekezaji."
+   ],
+   [
+    "⚠️",
+    "Jihadhari na magofu",
+    "Andika ufikiaji usio salama au eneo lililofungwa."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, kila sehemu inaweza kutembelewa?",
+    "Hapana. Hakiki ufikiaji na saa kwa msimamizi wa eneo na utii mabango."
+   ],
+   [
+    "Je, naweza kutafuta vitu katika eneo?",
+    "Usichimbe wala kuchukua chochote. Ukipata kitu, waarifu wenye mamlaka."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kasri",
+  "fort": "boma",
+  "ruins": "magofu",
+  "archaeological_site": "eneo la akiolojia",
+  "defensive": "ya ulinzi",
+  "stately": "jumba la kifahari",
+  "fortress": "ngome",
+  "manor": "nyumba ya kabaila",
+  "palace": "ikulu",
+  "fortification": "uzio wa kijeshi",
+  "tumulus": "kilima cha kaburi",
+  "settlement": "makazi ya kale",
+  "yes": "ndiyo",
+  "no": "hapana"
+ },
+ "filters": {
+  "castle": "🏰 Makasri",
+  "arch": "🏺 Akiolojia",
+  "lmi": "🏷️ Yenye msimbo LMI"
+ }
+}
