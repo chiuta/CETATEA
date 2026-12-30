@@ -1,0 +1,67 @@
+{
+ "tagline": "keleh, qesr û cihên arkeolojîk",
+ "singular": "Cih",
+ "fields": {
+  "historic": "Cureyê dîrokî",
+  "castle_type": "Cureyê qesrê",
+  "site_type": "Cureyê cih",
+  "start_date": "Ji dîroka",
+  "ref:RO:lmi": "Koda mîrateyê LMI",
+  "opening_hours": "Demjimêr",
+  "fee": "Heqê ketinê",
+  "phone": "Telefon",
+  "website": "Malper"
+ },
+ "reports": {
+  "ok": "✅ Dikare bê serdankirin",
+  "closed": "🚧 Girtî an di bin karan de",
+  "danger": "⚠️ Gihîştina ne ewle"
+ },
+ "landing": {
+  "headline": "Kelehek li nêzîk heye?",
+  "lead": "Keleh, qesr, wêrane û cihên arkeolojîk ên li Romanyayê ji OpenStreetMap. Hin ji wan tenê şopên di axê de ne.",
+  "cards": [
+   [
+    "🗺️",
+    "Pêşniyarên gerê",
+    "Bibîne ka li ser rêya te çi heye û rêberiyê veke."
+   ],
+   [
+    "⚠️",
+    "Hay ji wêraneyan hebe",
+    "Gihîştina ne ewle an cihekî girtî ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Ez dikarim serdana her xalê bikim?",
+    "Na. Gihîştin û demjimêran ji rêveberê cih kontrol bike û li gorî nîşanên li wir tevbigere."
+   ],
+   [
+    "Ez dikarim li cihekî arkeolojîk li tiştan bigerim?",
+    "Nekole û tiştekî nebe. Heke tu tiştekî bibînî, ji rayedaran re bêje."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "qesr",
+  "fort": "kela",
+  "ruins": "wêrane",
+  "archaeological_site": "cihê arkeolojîk",
+  "defensive": "parastinî",
+  "stately": "xaniyê axatiyê",
+  "fortress": "keleh",
+  "manor": "koşka gundewarî",
+  "palace": "seray",
+  "fortification": "sûr û parastin",
+  "tumulus": "girik (tumulus)",
+  "settlement": "niştegeh",
+  "yes": "erê",
+  "no": "na"
+ },
+ "filters": {
+  "castle": "🏰 Qesr",
+  "arch": "🏺 Arkeolojî",
+  "lmi": "🏷️ Bi koda LMI"
+ }
+}

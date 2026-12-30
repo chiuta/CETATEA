@@ -1,0 +1,67 @@
+{
+ "tagline": "qalalar, qəsrlər və arxeoloji ərazilər",
+ "singular": "Ərazi",
+ "fields": {
+  "historic": "Tarixi növ",
+  "castle_type": "Qəsrin növü",
+  "site_type": "Ərazinin növü",
+  "start_date": "Yaranma tarixi",
+  "ref:RO:lmi": "LMI irs kodu",
+  "opening_hours": "İş saatları",
+  "fee": "Ödəniş",
+  "phone": "Telefon",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Ziyarət etmək olar",
+  "closed": "🚧 Bağlıdır və ya təmirdədir",
+  "danger": "⚠️ Təhlükəli giriş"
+ },
+ "landing": {
+  "headline": "Yaxınlıqda qala varmı?",
+  "lead": "OpenStreetMap-dən Rumıniyadakı qalalar, qəsrlər, xarabalıqlar və arxeoloji ərazilər. Bəziləri yalnız torpaqdakı izlərdir.",
+  "cards": [
+   [
+    "🗺️",
+    "Səyahət ideyaları",
+    "Yolunuzun üstündə nə olduğuna baxın və naviqasiyanı açın."
+   ],
+   [
+    "⚠️",
+    "Xarabalıqlarda ehtiyatlı olun",
+    "Təhlükəli girişi və ya bağlı ərazini qeyd edin."
+   ]
+  ],
+  "faq": [
+   [
+    "Hər nöqtəni ziyarət edə bilərəmmi?",
+    "Xeyr. Giriş imkanını və iş saatlarını ərazinin idarəçisindən yoxlayın və yerindəki nişanlara riayət edin."
+   ],
+   [
+    "Ərazidə əşya axtara bilərəmmi?",
+    "Qazmayın və heç nə götürməyin. Bir şey tapsanız, səlahiyyətli orqanlara bildirin."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "qəsr",
+  "fort": "istehkam",
+  "ruins": "xarabalıqlar",
+  "archaeological_site": "arxeoloji ərazi",
+  "defensive": "müdafiə tikilisi",
+  "stately": "malikanə",
+  "fortress": "qala",
+  "manor": "mülkədar evi",
+  "palace": "saray",
+  "fortification": "istehkam qurğusu",
+  "tumulus": "kurqan",
+  "settlement": "yaşayış məskəni",
+  "yes": "bəli",
+  "no": "xeyr"
+ },
+ "filters": {
+  "castle": "🏰 Qəsrlər",
+  "arch": "🏺 Arxeologiya",
+  "lmi": "🏷️ LMI kodu olanlar"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "tagline": "gotorlekuak, gazteluak eta aztarnategi arkeologikoak",
+ "singular": "Aztarnategia",
+ "fields": {
+  "historic": "Mota historikoa",
+  "castle_type": "Gaztelu mota",
+  "site_type": "Aztarnategi mota",
+  "start_date": "Data",
+  "ref:RO:lmi": "LMI ondare-kodea",
+  "opening_hours": "Ordutegia",
+  "fee": "Sarrera-saria",
+  "phone": "Telefonoa",
+  "website": "Webgunea"
+ },
+ "reports": {
+  "ok": "✅ Bisita daiteke",
+  "closed": "🚧 Itxita edo obretan",
+  "danger": "⚠️ Sarbide arriskutsua"
+ },
+ "landing": {
+  "headline": "Gotorlekurik inguruan?",
+  "lead": "Errumaniako gotorlekuak, gazteluak, hondakinak eta aztarnategi arkeologikoak, OpenStreetMap-etik. Batzuk lurreko arrastoak baino ez dira.",
+  "cards": [
+   [
+    "🗺️",
+    "Txangoetarako ideiak",
+    "Ikusi zer dagoen bidean eta ireki nabigazioa."
+   ],
+   [
+    "⚠️",
+    "Kontuz hondakinekin",
+    "Jakinarazi sarbide arriskutsua edo itxitako lekua."
+   ]
+  ],
+  "faq": [
+   [
+    "Puntu guztiak bisita daitezke?",
+    "Ez. Egiaztatu sarbidea eta ordutegia lekuaren kudeatzailearekin eta bete bertako seinaleak."
+   ],
+   [
+    "Objektuak bila ditzaket aztarnategi batean?",
+    "Ez indusi eta ez hartu ezer. Zerbait aurkitzen baduzu, jakinarazi agintariei."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "gaztelua",
+  "fort": "gotorlekua",
+  "ruins": "hondakinak",
+  "archaeological_site": "aztarnategi arkeologikoa",
+  "defensive": "defentsarako",
+  "stately": "jauregi-etxea",
+  "fortress": "gotorlekua",
+  "manor": "jauretxea",
+  "palace": "jauregia",
+  "fortification": "gotorlana",
+  "tumulus": "tumulua",
+  "settlement": "kokalekua",
+  "yes": "bai",
+  "no": "ez"
+ },
+ "filters": {
+  "castle": "🏰 Gazteluak",
+  "arch": "🏺 Arkeologia",
+  "lmi": "🏷️ LMI kodearekin"
+ }
+}

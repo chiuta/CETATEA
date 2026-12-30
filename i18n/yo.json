@@ -1,0 +1,67 @@
+{
+ "tagline": "àwọn odi agbára, ààfin ológun àti àwọn ibi ìwalẹ̀pìtàn",
+ "singular": "Ibi",
+ "fields": {
+  "historic": "Irú ìtàn",
+  "castle_type": "Irú ààfin ológun",
+  "site_type": "Irú ibi",
+  "start_date": "Ó wà láti",
+  "ref:RO:lmi": "Kóòdù ohun àjogúnbá LMI",
+  "opening_hours": "Àwọn wákàtí",
+  "fee": "Owó ìwọlé",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù"
+ },
+ "reports": {
+  "ok": "✅ A lè ṣèbẹ̀wò",
+  "closed": "🚧 Ó ti pa tàbí a ń ṣiṣẹ́ lórí rẹ̀",
+  "danger": "⚠️ Ìwọlé léwu"
+ },
+ "landing": {
+  "headline": "Ṣé odi agbára kankan wà nítòsí?",
+  "lead": "Àwọn odi agbára, ààfin ológun, àlàpà àti ibi ìwalẹ̀pìtàn ní Romania láti OpenStreetMap. Àwọn kan jẹ́ àmì lásán nínú ilẹ̀.",
+  "cards": [
+   [
+    "🗺️",
+    "Àwọn àbá ìrìn-àjò",
+    "Wo ohun tó wà lójú ọ̀nà rẹ kí o sì ṣí atọ́nà."
+   ],
+   [
+    "⚠️",
+    "Ṣọ́ra fún àwọn àlàpà",
+    "Ṣàkíyèsí ìwọlé tó léwu tàbí ibi tó ti pa."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé mo lè ṣèbẹ̀wò sí gbogbo ojú-ibi?",
+    "Rárá. Ṣàyẹ̀wò ìwọlé àti wákàtí lọ́dọ̀ alákòóso ibi náà, kí o sì ṣègbọràn sí àwọn àmì ìkìlọ̀ níbẹ̀."
+   ],
+   [
+    "Ṣé mo lè wá àwọn nǹkan ní ibi ìtàn kan?",
+    "Má ṣe walẹ̀ tàbí mú ohunkóhun. Tí o bá rí nǹkan kan, sọ fún àwọn aláṣẹ."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "ààfin ológun",
+  "fort": "ibùdó ológun olódi",
+  "ruins": "àlàpà",
+  "archaeological_site": "ibi ìwalẹ̀pìtàn",
+  "defensive": "ti ààbò ogun",
+  "stately": "ilé ńlá ọlọ́lá",
+  "fortress": "odi agbára",
+  "manor": "ilé onílẹ̀",
+  "palace": "ààfin",
+  "fortification": "ìmọdisí",
+  "tumulus": "òkìtì ibojì",
+  "settlement": "ibùgbé àtijọ́",
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá"
+ },
+ "filters": {
+  "castle": "🏰 Àwọn ààfin ológun",
+  "arch": "🏺 Ìwalẹ̀pìtàn",
+  "lmi": "🏷️ Pẹ̀lú kóòdù LMI"
+ }
+}

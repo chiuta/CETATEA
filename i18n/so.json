@@ -1,0 +1,67 @@
+{
+ "tagline": "qalcado, qasriyo iyo goobo qadiimi ah",
+ "singular": "Goob",
+ "fields": {
+  "historic": "Nooca taariikhiga ah",
+  "castle_type": "Nooca qasriga",
+  "site_type": "Nooca goobta",
+  "start_date": "Waxay taariikhdeedu tahay",
+  "ref:RO:lmi": "Koodka dhaxalka LMI",
+  "opening_hours": "Saacadaha",
+  "fee": "Khidmad",
+  "phone": "Telefoon",
+  "website": "Mareeg"
+ },
+ "reports": {
+  "ok": "✅ Waa la booqan karaa",
+  "closed": "🚧 Wuu xiran yahay ama shaqo ayaa ka socota",
+  "danger": "⚠️ Gelitaan aan ammaan ahayn"
+ },
+ "landing": {
+  "headline": "Ma jirtaa qalcad dhow?",
+  "lead": "Qalcado, qasriyo, burburro iyo goobo qadiimi ah oo Romania ah oo laga soo qaatay OpenStreetMap. Qaar waa raad dhulka ku jira oo kaliya.",
+  "cards": [
+   [
+    "🗺️",
+    "Fikrado socdaal",
+    "Arag waxa jidkaaga ku yaal oo fur jihaynta."
+   ],
+   [
+    "⚠️",
+    "Iska jir burburrada",
+    "Diiwaangeli gelitaan aan ammaan ahayn ama goob xiran."
+   ]
+  ],
+  "faq": [
+   [
+    "Bar kasta ma booqan karaa?",
+    "Maya. Gelitaanka iyo saacadaha ka hubi maamulaha goobta, una hoggaansan calaamadaha goobta ku yaal."
+   ],
+   [
+    "Goobta walxo ma ka raadin karaa?",
+    "Waxba ha qodin hana qaadan. Haddaad wax hesho, u sheeg maamulka."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "qasri",
+  "fort": "qalcad yar",
+  "ruins": "burburro",
+  "archaeological_site": "goob qadiimi ah",
+  "defensive": "difaaceed",
+  "stately": "guri weyn oo sharaf leh",
+  "fortress": "qalcad",
+  "manor": "guri-maamul duug ah",
+  "palace": "daar boqortooyo",
+  "fortification": "deyr difaaceed",
+  "tumulus": "tuulo-qabri",
+  "settlement": "degsiimo",
+  "yes": "haa",
+  "no": "maya"
+ },
+ "filters": {
+  "castle": "🏰 Qasriyo",
+  "arch": "🏺 Cilmiga qadiimiga",
+  "lmi": "🏷️ Leh koodka LMI"
+ }
+}

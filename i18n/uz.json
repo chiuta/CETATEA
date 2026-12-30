@@ -1,0 +1,67 @@
+{
+ "tagline": "qalʼalar, qasrlar va arxeologik yodgorliklar",
+ "singular": "Obyekt",
+ "fields": {
+  "historic": "Tarixiy turi",
+  "castle_type": "Qasr turi",
+  "site_type": "Obyekt turi",
+  "start_date": "Yaratilgan sanasi",
+  "ref:RO:lmi": "LMI meros kodi",
+  "opening_hours": "Ish vaqti",
+  "fee": "Toʻlov",
+  "phone": "Telefon",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Tashrif buyursa boʻladi",
+  "closed": "🚧 Yopiq yoki taʼmirda",
+  "danger": "⚠️ Kirish xavfli"
+ },
+ "landing": {
+  "headline": "Yaqinda biror qalʼa bormi?",
+  "lead": "OpenStreetMapʼdan olingan Ruminiyadagi qalʼalar, qasrlar, xarobalar va arxeologik yodgorliklar. Baʼzilari faqat yerdagi izlar xolos.",
+  "cards": [
+   [
+    "🗺️",
+    "Sayohat gʻoyalari",
+    "Yoʻlingizda nima borligini koʻring va navigatsiyani oching."
+   ],
+   [
+    "⚠️",
+    "Xarobalarda ehtiyot boʻling",
+    "Xavfli kirish yoki yopiq obyektni qayd eting."
+   ]
+  ],
+  "faq": [
+   [
+    "Har bir nuqtaga borsa boʻladimi?",
+    "Yoʻq. Kirish tartibi va ish vaqtini obyekt maʼmuriyatidan aniqlang va joyidagi belgilarga rioya qiling."
+   ],
+   [
+    "Obyektda buyumlar qidirsam boʻladimi?",
+    "Hech narsani qazimang va olib ketmang. Biror narsa topsangiz, rasmiylarga xabar bering."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "qasr",
+  "fort": "qalʼacha",
+  "ruins": "xarobalar",
+  "archaeological_site": "arxeologik yodgorlik",
+  "defensive": "mudofaa inshooti",
+  "stately": "zodagonlar uyi",
+  "fortress": "qalʼa",
+  "manor": "qoʻrgʻon-hovli",
+  "palace": "saroy",
+  "fortification": "istehkom",
+  "tumulus": "qoʻrgʻon (tepalik)",
+  "settlement": "manzilgoh",
+  "yes": "ha",
+  "no": "yoʻq"
+ },
+ "filters": {
+  "castle": "🏰 Qasrlar",
+  "arch": "🏺 Arxeologiya",
+  "lmi": "🏷️ LMI kodli"
+ }
+}

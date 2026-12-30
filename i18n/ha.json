@@ -1,0 +1,67 @@
+{
+ "tagline": "ganuwa, gidajen sarauta da wuraren kayan tarihi na ƙasa",
+ "singular": "Wurin tarihi",
+ "fields": {
+  "historic": "Irin tarihi",
+  "castle_type": "Irin gidan sarauta",
+  "site_type": "Irin wurin",
+  "start_date": "Ya samo asali daga",
+  "ref:RO:lmi": "Lambar gadon tarihi ta LMI",
+  "opening_hours": "Lokutan aiki",
+  "fee": "Kuɗin shiga",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo"
+ },
+ "reports": {
+  "ok": "✅ Ana iya ziyarta",
+  "closed": "🚧 A rufe ko ana aiki",
+  "danger": "⚠️ Shiga mai haɗari"
+ },
+ "landing": {
+  "headline": "Akwai ganuwa a kusa?",
+  "lead": "Ganuwa, gidajen sarauta, kufai da wuraren kayan tarihi na ƙasa a Romania daga OpenStreetMap. Wasu alamu ne kawai a ƙasa.",
+  "cards": [
+   [
+    "🗺️",
+    "Shawarwarin tafiya",
+    "Duba abin da ke kan hanyarka sannan ka buɗe kewayawa."
+   ],
+   [
+    "⚠️",
+    "Kula da kufai",
+    "Nuna shiga mai haɗari ko wurin da aka rufe."
+   ]
+  ],
+  "faq": [
+   [
+    "Zan iya ziyartar kowane wuri?",
+    "A'a. Tabbatar da hanyar shiga da lokutan aiki wurin mai kula da wurin, kuma ka bi alamomin da ke wurin."
+   ],
+   [
+    "Zan iya neman abubuwa a wurin tarihi?",
+    "Kada ka haƙa ko ka ɗauki komai. Idan ka sami wani abu, sanar da hukuma."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "gidan sarauta",
+  "fort": "sansanin soja",
+  "ruins": "kufai",
+  "archaeological_site": "wurin kayan tarihi na ƙasa",
+  "defensive": "na tsaro",
+  "stately": "babban gidan alfarma",
+  "fortress": "ganuwa",
+  "manor": "gidan manyan gona",
+  "palace": "fada",
+  "fortification": "ginin tsaro",
+  "tumulus": "tudun kabari",
+  "settlement": "matsugunni",
+  "yes": "eh",
+  "no": "a'a"
+ },
+ "filters": {
+  "castle": "🏰 Gidajen sarauta",
+  "arch": "🏺 Kayan tarihin ƙasa",
+  "lmi": "🏷️ Mai lambar LMI"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "tagline": "fortalezas, castelos e xacementos arqueolóxicos",
+ "singular": "Sitio",
+ "fields": {
+  "historic": "Tipo histórico",
+  "castle_type": "Tipo de castelo",
+  "site_type": "Tipo de sitio",
+  "start_date": "Data de",
+  "ref:RO:lmi": "Código de patrimonio LMI",
+  "opening_hours": "Horario",
+  "fee": "Entrada de pagamento",
+  "phone": "Teléfono",
+  "website": "Sitio web"
+ },
+ "reports": {
+  "ok": "✅ Pódese visitar",
+  "closed": "🚧 Pechado ou en obras",
+  "danger": "⚠️ Acceso perigoso"
+ },
+ "landing": {
+  "headline": "Hai algunha fortaleza preto?",
+  "lead": "Fortalezas, castelos, ruínas e xacementos arqueolóxicos de Romanía segundo OpenStreetMap. Algúns son só restos no chan.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideas para excursións",
+    "Mira o que hai no teu camiño e abre a navegación."
+   ],
+   [
+    "⚠️",
+    "Coidado coas ruínas",
+    "Avisa dun acceso perigoso ou dun sitio pechado."
+   ]
+  ],
+  "faq": [
+   [
+    "Pódense visitar todos os puntos?",
+    "Non. Consulta o acceso e o horario co responsable do sitio e respecta os sinais no lugar."
+   ],
+   [
+    "Podo buscar obxectos nun xacemento?",
+    "Non escaves nin leves nada. Se atopas algo, avisa as autoridades."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castelo",
+  "fort": "forte",
+  "ruins": "ruínas",
+  "archaeological_site": "xacemento arqueolóxico",
+  "defensive": "defensivo",
+  "stately": "casa señorial",
+  "fortress": "fortaleza",
+  "manor": "pazo señorial",
+  "palace": "palacio",
+  "fortification": "fortificación",
+  "tumulus": "túmulo",
+  "settlement": "asentamento",
+  "yes": "si",
+  "no": "non"
+ },
+ "filters": {
+  "castle": "🏰 Castelos",
+  "arch": "🏺 Arqueoloxía",
+  "lmi": "🏷️ Con código LMI"
+ }
+}

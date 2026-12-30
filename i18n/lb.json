@@ -1,0 +1,67 @@
+{
+ "tagline": "Festungen, Schlässer an archeologesch Siten",
+ "singular": "Sitt",
+ "fields": {
+  "historic": "Historeschen Typ",
+  "castle_type": "Typ vu Schlass",
+  "site_type": "Typ vu Sitt",
+  "start_date": "Datéiert vu",
+  "ref:RO:lmi": "LMI-Patrimoinescode",
+  "opening_hours": "Ëffnungszäiten",
+  "fee": "Entrée",
+  "phone": "Telefon",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Ka besicht ginn",
+  "closed": "🚧 Zou oder Aarbechten",
+  "danger": "⚠️ Onsécheren Zougang"
+ },
+ "landing": {
+  "headline": "Eng Festung an der Géigend?",
+  "lead": "Festungen, Schlässer, Ruinen an archeologesch Siten a Rumänien aus OpenStreetMap. Vu verschiddene sinn et nëmmen nach Spueren am Buedem.",
+  "cards": [
+   [
+    "🗺️",
+    "Iddie fir Ausflich",
+    "Kuckt, wat um Wee läit, a start d'Navigatioun."
+   ],
+   [
+    "⚠️",
+    "Opgepasst bei de Ruinen",
+    "Mellt en onsécheren Zougang oder eng zou Sitt."
+   ]
+  ],
+  "faq": [
+   [
+    "Kann ech all Punkt besichen?",
+    "Nee. Kontrolléiert Zougang an Ëffnungszäite beim Verwalter vun der Sitt a befollegt d'Schëlder op der Plaz."
+   ],
+   [
+    "Däerf ech op enger Sitt no Objete sichen?",
+    "Gruewt näischt aus an huelt näischt mat. Wann Dir eppes fannt, sot den Autoritéite Bescheed."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "Schlass",
+  "fort": "Fort",
+  "ruins": "Ruinen",
+  "archaeological_site": "archeologesch Sitt",
+  "defensive": "defensiv",
+  "stately": "Härenhaus",
+  "fortress": "Festung",
+  "manor": "Gutshaus",
+  "palace": "Palais",
+  "fortification": "Befestegung",
+  "tumulus": "Grafhiwwel",
+  "settlement": "Siidlung",
+  "yes": "jo",
+  "no": "nee"
+ },
+ "filters": {
+  "castle": "🏰 Schlässer",
+  "arch": "🏺 Archeologie",
+  "lmi": "🏷️ Mat LMI-Code"
+ }
+}

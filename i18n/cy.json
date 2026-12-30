@@ -1,0 +1,67 @@
+{
+ "tagline": "caerau, cestyll a safleoedd archaeolegol",
+ "singular": "Safle",
+ "fields": {
+  "historic": "Math hanesyddol",
+  "castle_type": "Math o gastell",
+  "site_type": "Math o safle",
+  "start_date": "Yn dyddio o",
+  "ref:RO:lmi": "Cod treftadaeth LMI",
+  "opening_hours": "Oriau",
+  "fee": "Tâl mynediad",
+  "phone": "Ffôn",
+  "website": "Gwefan"
+ },
+ "reports": {
+  "ok": "✅ Gellir ymweld",
+  "closed": "🚧 Ar gau neu waith ar y gweill",
+  "danger": "⚠️ Mynediad anniogel"
+ },
+ "landing": {
+  "headline": "Oes caer gerllaw?",
+  "lead": "Caerau, cestyll, adfeilion a safleoedd archaeolegol yn Rwmania o OpenStreetMap. Dim ond olion yn y ddaear yw rhai.",
+  "cards": [
+   [
+    "🗺️",
+    "Syniadau am deithiau",
+    "Gweld beth sydd ar eich ffordd ac agor y llywio."
+   ],
+   [
+    "⚠️",
+    "Gofal gyda'r adfeilion",
+    "Nodwch fynediad anniogel neu safle ar gau."
+   ]
+  ],
+  "faq": [
+   [
+    "Alla i ymweld â phob pwynt?",
+    "Na allwch. Gwiriwch y mynediad a'r oriau gyda rheolwr y safle ac ufuddhewch i'r arwyddion ar y safle."
+   ],
+   [
+    "Ga i chwilio am wrthrychau ar safle?",
+    "Peidiwch â chloddio na chymryd dim. Os dewch o hyd i rywbeth, rhowch wybod i'r awdurdodau."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "castell",
+  "fort": "caer",
+  "ruins": "adfeilion",
+  "archaeological_site": "safle archaeolegol",
+  "defensive": "amddiffynnol",
+  "stately": "plasty",
+  "fortress": "amddiffynfa",
+  "manor": "maenordy",
+  "palace": "palas",
+  "fortification": "amddiffynfeydd",
+  "tumulus": "twmwlws",
+  "settlement": "anheddiad",
+  "yes": "ie",
+  "no": "na"
+ },
+ "filters": {
+  "castle": "🏰 Cestyll",
+  "arch": "🏺 Archaeoleg",
+  "lmi": "🏷️ Â chod LMI"
+ }
+}

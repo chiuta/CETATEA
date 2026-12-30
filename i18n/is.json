@@ -1,0 +1,67 @@
+{
+ "tagline": "virki, kastalar og fornleifastaðir",
+ "singular": "Staður",
+ "fields": {
+  "historic": "Söguleg tegund",
+  "castle_type": "Tegund kastala",
+  "site_type": "Tegund staðar",
+  "start_date": "Frá árinu",
+  "ref:RO:lmi": "LMI-minjanúmer",
+  "opening_hours": "Opnunartími",
+  "fee": "Aðgangseyrir",
+  "phone": "Sími",
+  "website": "Vefsíða"
+ },
+ "reports": {
+  "ok": "✅ Hægt að heimsækja",
+  "closed": "🚧 Lokað eða framkvæmdir í gangi",
+  "danger": "⚠️ Ótryggt aðgengi"
+ },
+ "landing": {
+  "headline": "Er virki í nágrenninu?",
+  "lead": "Virki, kastalar, rústir og fornleifastaðir í Rúmeníu úr OpenStreetMap. Sums staðar sjást aðeins ummerki í jörðinni.",
+  "cards": [
+   [
+    "🗺️",
+    "Hugmyndir að ferðum",
+    "Sjáðu hvað er á leiðinni og opnaðu leiðsögn."
+   ],
+   [
+    "⚠️",
+    "Varúð við rústir",
+    "Láttu vita um ótryggt aðgengi eða lokaðan stað."
+   ]
+  ],
+  "faq": [
+   [
+    "Er hægt að heimsækja alla punktana?",
+    "Nei. Kannaðu aðgang og opnunartíma hjá umsjónaraðila staðarins og fylgdu skiltum á staðnum."
+   ],
+   [
+    "Má ég leita að munum á minjastað?",
+    "Ekki grafa og ekki taka neitt. Ef þú finnur eitthvað, láttu yfirvöld vita."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "kastali",
+  "fort": "virki",
+  "ruins": "rústir",
+  "archaeological_site": "fornleifastaður",
+  "defensive": "varnarmannvirki",
+  "stately": "herrasetur",
+  "fortress": "vígi",
+  "manor": "höfðingjasetur",
+  "palace": "höll",
+  "fortification": "víggirðing",
+  "tumulus": "grafhaugur",
+  "settlement": "byggð",
+  "yes": "já",
+  "no": "nei"
+ },
+ "filters": {
+  "castle": "🏰 Kastalar",
+  "arch": "🏺 Fornleifar",
+  "lmi": "🏷️ Með LMI-númeri"
+ }
+}

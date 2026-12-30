@@ -1,0 +1,67 @@
+{
+ "tagline": "tvrđave, dvorci i arheološka nalazišta",
+ "singular": "Lokalitet",
+ "fields": {
+  "historic": "Historijska vrsta",
+  "castle_type": "Vrsta dvorca",
+  "site_type": "Vrsta lokaliteta",
+  "start_date": "Datira iz",
+  "ref:RO:lmi": "LMI šifra baštine",
+  "opening_hours": "Radno vrijeme",
+  "fee": "Ulaznica",
+  "phone": "Telefon",
+  "website": "Web stranica"
+ },
+ "reports": {
+  "ok": "✅ Može se posjetiti",
+  "closed": "🚧 Zatvoreno ili u radovima",
+  "danger": "⚠️ Nesiguran pristup"
+ },
+ "landing": {
+  "headline": "Ima li koja tvrđava u blizini?",
+  "lead": "Tvrđave, dvorci, ruševine i arheološka nalazišta u Rumuniji iz OpenStreetMap. Od nekih su ostali samo tragovi u tlu.",
+  "cards": [
+   [
+    "🗺️",
+    "Ideje za izlete",
+    "Pogledajte šta vam je usput i otvorite navigaciju."
+   ],
+   [
+    "⚠️",
+    "Pazite na ruševine",
+    "Zabilježite nesiguran pristup ili zatvoren lokalitet."
+   ]
+  ],
+  "faq": [
+   [
+    "Mogu li posjetiti svaku tačku?",
+    "Ne. Provjerite pristup i radno vrijeme kod upravitelja lokaliteta i poštujte znakove na licu mjesta."
+   ],
+   [
+    "Smijem li tražiti predmete na lokalitetu?",
+    "Nemojte kopati niti išta uzimati. Ako nešto pronađete, obavijestite nadležne."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "dvorac",
+  "fort": "utvrda",
+  "ruins": "ruševine",
+  "archaeological_site": "arheološko nalazište",
+  "defensive": "odbrambeni",
+  "stately": "ladanjski dvorac",
+  "fortress": "tvrđava",
+  "manor": "vlastelinska kuća",
+  "palace": "palača",
+  "fortification": "fortifikacija",
+  "tumulus": "tumul",
+  "settlement": "naselje",
+  "yes": "da",
+  "no": "ne"
+ },
+ "filters": {
+  "castle": "🏰 Dvorci",
+  "arch": "🏺 Arheologija",
+  "lmi": "🏷️ Sa LMI šifrom"
+ }
+}

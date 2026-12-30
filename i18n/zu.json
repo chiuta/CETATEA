@@ -1,0 +1,67 @@
+{
+ "tagline": "izinqaba, ama-castle nezindawo zemivubukulo",
+ "singular": "Indawo",
+ "fields": {
+  "historic": "Uhlobo lomlando",
+  "castle_type": "Uhlobo lwe-castle",
+  "site_type": "Uhlobo lwendawo",
+  "start_date": "Kusukela ngonyaka",
+  "ref:RO:lmi": "Ikhodi yamagugu ye-LMI",
+  "opening_hours": "Amahora",
+  "fee": "Imali yokungena",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi"
+ },
+ "reports": {
+  "ok": "✅ Ingavakashelwa",
+  "closed": "🚧 Kuvaliwe noma kuyasetshenzwa",
+  "danger": "⚠️ Ukungena okungaphephile"
+ },
+ "landing": {
+  "headline": "Ingabe ikhona inqaba eseduze?",
+  "lead": "Izinqaba, ama-castle, amanxiwa nezindawo zemivubukulo eRomania ezivela ku-OpenStreetMap. Ezinye ziyimikhondo nje emhlabathini.",
+  "cards": [
+   [
+    "🗺️",
+    "Imibono yohambo",
+    "Bona okusendleleni yakho bese uvula izinkomba."
+   ],
+   [
+    "⚠️",
+    "Qaphela amanxiwa",
+    "Bika ukungena okungaphephile noma indawo evaliwe."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ngingawavakashela wonke amaphuzu?",
+    "Cha. Hlola ukungena namahora nomphathi wendawo futhi uthobele izimpawu ezikhona lapho."
+   ],
+   [
+    "Ingabe ngingafuna izinto kulezi zindawo?",
+    "Ungambi futhi ungathathi lutho. Uma uthola okuthile, tshela iziphathimandla."
+   ]
+  ]
+ },
+ "values": {
+  "castle": "i-castle",
+  "fort": "inqaba encane",
+  "ruins": "amanxiwa",
+  "archaeological_site": "indawo yemivubukulo",
+  "defensive": "eyokuzivikela",
+  "stately": "umuzi wesicukuthwane",
+  "fortress": "inqaba",
+  "manor": "indlu enkulu yasemaphandleni",
+  "palace": "isigodlo",
+  "fortification": "ukuqiniswa kwezivikelo",
+  "tumulus": "iduma lasendulo",
+  "settlement": "indawo yokuhlala yasendulo",
+  "yes": "yebo",
+  "no": "cha"
+ },
+ "filters": {
+  "castle": "🏰 Ama-castle",
+  "arch": "🏺 Imivubukulo",
+  "lmi": "🏷️ Ezinekhodi ye-LMI"
+ }
+}
